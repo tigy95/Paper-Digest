@@ -1,0 +1,39 @@
+name: Weekly CV-Exercise Paper Digest
+
+on:
+  schedule:
+    # 매주 월요일 오전 7시 (한국 시간 KST = UTC+9 -> 일요일 22:00 UTC)
+    - cron: "0 22 * * 0"
+  workflow_dispatch: # GitHub Actions 탭에서 수동으로 즉시 실행 가능
+
+permissions:
+  contents: write # papers.json을 저장소에 자동 커밋하기 위한 권한
+
+jobs:
+  fetch-and-summarize:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 저장소 코드 불러오기
+        uses: actions/checkout@v4
+
+      - name: Python 환경 설정
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 필요한 라이브러리 설치
+        run: pip install -r requirements.txt
+
+      - name: 최신 논문 수집 및 Gemini 요약 실행
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python fetch_papers.py
+
+      - name: 업데이트된 papers.json 저장소에 반영
+        run: |
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git add papers.json
+          git diff --quiet && git diff --staged --quiet || git commit -m "chore: update weekly paper digest ($(date +'%Y-%m-%d'))"
+          git push
