@@ -35,83 +35,87 @@ def match_keywords(text: str) -> list[str]:
 
 def fetch_pubmed(days: int = DAYS_BACK) -> list[dict]:
     """PubMed E-utilities API로 최근 논문 수집"""
-    cv_q = " OR ".join(f'"{t}"[Title/Abstract]' for t in CV_TERMS)
-    ex_q = " OR ".join(f'"{t}"[Title/Abstract]' for t in EX_TERMS)
-    pop_q = " OR ".join(f'"{t}"[Title/Abstract]' for t in POP_TERMS)
-    query = f"({cv_q}) AND ({ex_q} OR {pop_q})"
+    try:
+        cv_q = " OR ".join(f'"{t}"[Title/Abstract]' for t in CV_TERMS)
+        ex_q = " OR ".join(f'"{t}"[Title/Abstract]' for t in EX_TERMS)
+        pop_q = " OR ".join(f'"{t}"[Title/Abstract]' for t in POP_TERMS)
+        query = f"({cv_q}) AND ({ex_q} OR {pop_q})"
 
-    esearch_url = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
-    params = {
-        "db": "pubmed",
-        "term": query,
-        "reldate": days,
-        "datetype": "pdat",
-        "retmax": MAX_PAPERS_PER_SOURCE,
-        "retmode": "json",
-        "sort": "pub_date",
-    }
-    res = requests.get(esearch_url, params=params, timeout=30)
-    res.raise_for_status()
-    pmids = res.json().get("esearchresult", {}).get("idlist", [])
-    if not pmids:
+        esearch_url = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+        params = {
+            "db": "pubmed",
+            "term": query,
+            "reldate": days,
+            "datetype": "pdat",
+            "retmax": MAX_PAPERS_PER_SOURCE,
+            "retmode": "json",
+            "sort": "pub_date",
+        }
+        res = requests.get(esearch_url, params=params, timeout=30)
+        res.raise_for_status()
+        pmids = res.json().get("esearchresult", {}).get("idlist", [])
+        if not pmids:
+            return []
+
+        efetch_url = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
+        fetch_res = requests.get(
+            efetch_url,
+            params={"db": "pubmed", "id": ",".join(pmids), "retmode": "xml"},
+            timeout=30,
+        )
+        fetch_res.raise_for_status()
+
+        root = ET.fromstring(fetch_res.text)
+        papers = []
+        for article in root.findall(".//PubmedArticle"):
+            pmid = article.findtext(".//MedlineCitation/PMID", default="")
+            title_el = article.find(".//ArticleTitle")
+            title = "".join(title_el.itertext()).strip() if title_el is not None else ""
+            journal = article.findtext(".//Journal/Title", default="PubMed")
+
+            # 발행일 파싱
+            pub_date = article.find(".//Journal/JournalIssue/PubDate")
+            year = pub_date.findtext("Year", default=str(datetime.now().year)) if pub_date is not None else str(datetime.now().year)
+            month = pub_date.findtext("Month", default="01") if pub_date is not None else "01"
+            day = pub_date.findtext("Day", default="01") if pub_date is not None else "01"
+            date_str = f"{year}-{month}-{day}"
+
+            # 초록 결합
+            abstract_parts = ["".join(el.itertext()).strip() for el in article.findall(".//Abstract/AbstractText")]
+            abstract = " ".join(p for p in abstract_parts if p)
+
+            # DOI 추출
+            doi = ""
+            for aid in article.findall(".//ArticleIdList/ArticleId"):
+                if aid.attrib.get("IdType") == "doi":
+                    doi = aid.text.strip()
+                    break
+
+            # 저자 추출 (최대 3명)
+            authors = []
+            for author in article.findall(".//AuthorList/Author")[:3]:
+                last = author.findtext("LastName", default="")
+                init = author.findtext("Initials", default="")
+                if last:
+                    authors.append(f"{last} {init}".strip())
+
+            if title:
+                papers.append({
+                    "id": f"pmid_{pmid}",
+                    "source": "PubMed",
+                    "title": title,
+                    "authors": ", ".join(authors) + (" et al." if len(authors) == 3 else ""),
+                    "journal": journal,
+                    "published_date": date_str,
+                    "doi": doi,
+                    "url": f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/",
+                    "abstract": abstract,
+                    "keywords": match_keywords(f"{title} {abstract}"),
+                })
+        return papers
+    except Exception as e:
+        print(f"[PubMed 수집 오류 - 건너뜀] {e}")
         return []
-
-    efetch_url = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
-    fetch_res = requests.get(
-        efetch_url,
-        params={"db": "pubmed", "id": ",".join(pmids), "retmode": "xml"},
-        timeout=30,
-    )
-    fetch_res.raise_for_status()
-
-    root = ET.fromstring(fetch_res.text)
-    papers = []
-    for article in root.findall(".//PubmedArticle"):
-        pmid = article.findtext(".//MedlineCitation/PMID", default="")
-        title_el = article.find(".//ArticleTitle")
-        title = "".join(title_el.itertext()).strip() if title_el is not None else ""
-        journal = article.findtext(".//Journal/Title", default="PubMed")
-
-        # 발행일 파싱
-        pub_date = article.find(".//Journal/JournalIssue/PubDate")
-        year = pub_date.findtext("Year", default=str(datetime.now().year)) if pub_date is not None else str(datetime.now().year)
-        month = pub_date.findtext("Month", default="01") if pub_date is not None else "01"
-        day = pub_date.findtext("Day", default="01") if pub_date is not None else "01"
-        date_str = f"{year}-{month}-{day}"
-
-        # 초록 결합
-        abstract_parts = ["".join(el.itertext()).strip() for el in article.findall(".//Abstract/AbstractText")]
-        abstract = " ".join(p for p in abstract_parts if p)
-
-        # DOI 추출
-        doi = ""
-        for aid in article.findall(".//ArticleIdList/ArticleId"):
-            if aid.attrib.get("IdType") == "doi":
-                doi = aid.text.strip()
-                break
-
-        # 저자 추출 (최대 3명)
-        authors = []
-        for author in article.findall(".//AuthorList/Author")[:3]:
-            last = author.findtext("LastName", default="")
-            init = author.findtext("Initials", default="")
-            if last:
-                authors.append(f"{last} {init}".strip())
-
-        if title:
-            papers.append({
-                "id": f"pmid_{pmid}",
-                "source": "PubMed",
-                "title": title,
-                "authors": ", ".join(authors) + (" et al." if len(authors) == 3 else ""),
-                "journal": journal,
-                "published_date": date_str,
-                "doi": doi,
-                "url": f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/",
-                "abstract": abstract,
-                "keywords": match_keywords(f"{title} {abstract}"),
-            })
-    return papers
 
 
 def reconstruct_openalex_abstract(inverted_index: dict | None) -> str:
@@ -127,45 +131,52 @@ def reconstruct_openalex_abstract(inverted_index: dict | None) -> str:
 
 def fetch_openalex(days: int = DAYS_BACK) -> list[dict]:
     """OpenAlex API로 SCIE/Scopus/Google Scholar 색인 최신 논문 수집"""
-    since_date = (datetime.now(timezone.utc) - timedelta(days=days)).strftime("%Y-%m-%d")
-    search_query = '("endothelial function" OR "arterial stiffness" OR "cardiac function") AND (exercise OR "physical activity" OR HIIT OR aging OR diabetes OR hypertension OR obesity)'
+    try:
+        since_date = (datetime.now(timezone.utc) - timedelta(days=days)).strftime("%Y-%m-%d")
+        search_query = '("endothelial function" OR "arterial stiffness" OR "cardiac function") AND (exercise OR "physical activity" OR HIIT OR aging OR diabetes OR hypertension OR obesity)'
 
-    url = "https://api.openalex.org/works"
-    params = {
-        "search": search_query,
-        "filter": f"from_publication_date:{since_date},type:article",
-        "sort": "publication_date:desc",
-        "per-page": MAX_PAPERS_PER_SOURCE,
-    }
-    res = requests.get(url, params=params, timeout=30)
-    res.raise_for_status()
+        url = "https://api.openalex.org/works"
+        headers = {
+            "User-Agent": "CVPaperDigest/1.0 (mailto:cv-paper-digest@users.noreply.github.com)"
+        }
+        params = {
+            "search": search_query,
+            "filter": f"from_publication_date:{since_date},type:article",
+            "sort": "publication_date:desc",
+            "per-page": MAX_PAPERS_PER_SOURCE,
+        }
+        res = requests.get(url, params=params, headers=headers, timeout=30)
+        res.raise_for_status()
 
-    papers = []
-    for item in res.json().get("results", []):
-        title = (item.get("title") or "").strip()
-        if not title:
-            continue
-        abstract = reconstruct_openalex_abstract(item.get("abstract_inverted_index"))
-        doi_raw = item.get("doi") or ""
-        doi = doi_raw.replace("https://doi.org/", "").strip()
-        source_info = (item.get("primary_location") or {}).get("source") or {}
-        journal = source_info.get("display_name") or "OpenAlex"
-        authors = [a.get("author", {}).get("display_name", "") for a in item.get("authorships", [])[:3]]
-        authors = [a for a in authors if a]
+        papers = []
+        for item in res.json().get("results", []):
+            title = (item.get("title") or "").strip()
+            if not title:
+                continue
+            abstract = reconstruct_openalex_abstract(item.get("abstract_inverted_index"))
+            doi_raw = item.get("doi") or ""
+            doi = doi_raw.replace("https://doi.org/", "").strip()
+            source_info = (item.get("primary_location") or {}).get("source") or {}
+            journal = source_info.get("display_name") or "OpenAlex"
+            authors = [a.get("author", {}).get("display_name", "") for a in item.get("authorships", [])[:3]]
+            authors = [a for a in authors if a]
 
-        papers.append({
-            "id": item.get("id", "").split("/")[-1],
-            "source": "OpenAlex",
-            "title": title,
-            "authors": ", ".join(authors) + (" et al." if len(authors) == 3 else ""),
-            "journal": journal,
-            "published_date": item.get("publication_date") or since_date,
-            "doi": doi,
-            "url": doi_raw if doi_raw else item.get("id", ""),
-            "abstract": abstract,
-            "keywords": match_keywords(f"{title} {abstract}"),
-        })
-    return papers
+            papers.append({
+                "id": item.get("id", "").split("/")[-1],
+                "source": "OpenAlex",
+                "title": title,
+                "authors": ", ".join(authors) + (" et al." if len(authors) == 3 else ""),
+                "journal": journal,
+                "published_date": item.get("publication_date") or since_date,
+                "doi": doi,
+                "url": doi_raw if doi_raw else item.get("id", ""),
+                "abstract": abstract,
+                "keywords": match_keywords(f"{title} {abstract}"),
+            })
+        return papers
+    except Exception as e:
+        print(f"[OpenAlex 수집 오류 - PubMed 결과만 계속 진행] {e}")
+        return []
 
 
 def summarize_with_gemini(paper: dict) -> dict:
