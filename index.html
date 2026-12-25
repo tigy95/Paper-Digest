@@ -1,0 +1,1462 @@
+<!DOCTYPE html>
+<html lang="ko" class="antialiased">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0F172A" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#F8FAFC" media="(prefers-color-scheme: light)" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="CV-Exercise" />
+  <title>CV-Exercise Paper Digest | 심혈관·운동생리 주간 논문 다이제스트</title>
+
+  <!-- Inline SVG App Icon for iOS/macOS Home Screen & Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230F172A'/%3E%3Cpath d='M10 34h10l6-16 10 30 6-14h12' fill='none' stroke='%236366F1' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='40' fill='%230F172A'/%3E%3Cpath d='M28 96h28l17-44 28 84 17-40h34' fill='none' stroke='%236366F1' stroke-width='14' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+
+  <!-- Fonts: Inter + Pretendard -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Pretendard"', '"Inter"', '-apple-system', 'BlinkMacSystemFont', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              navy: '#0F172A',
+              slate: '#1E293B',
+              indigo: '#4F46E5',
+              indigoHover: '#4338CA',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.4); border-radius: 9999px; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .glass-bar {
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+    .dark .glass-bar {
+      background: rgba(15, 23, 42, 0.9);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+    .pb-safe { padding-bottom: max(5rem, env(safe-area-inset-bottom)); }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200 selection:bg-indigo-500/20">
+
+  <!-- Hidden Local JSON File Input -->
+  <input type="file" id="local-json-input" accept=".json,application/json" class="hidden" />
+
+  <!-- Sticky Top Header -->
+  <header class="sticky top-0 z-30 glass-bar border-b border-slate-200/80 dark:border-slate-800/80">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 py-3 space-y-3">
+
+      <!-- Row 1: Brand + Update Badge + Primary Actions -->
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <!-- Brand & Auto-Update Pill -->
+        <div class="flex flex-wrap items-center gap-3 min-w-0">
+          <div class="flex items-center gap-2.5 min-w-0">
+            <div class="w-9 h-9 rounded-xl bg-brand-navy dark:bg-slate-800 border border-slate-700/60 flex items-center justify-center shrink-0 shadow-sm">
+              <svg class="w-5 h-5 text-indigo-400" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 12h3.5l2.5-6.5 4 13 2.5-6.5H21" />
+              </svg>
+            </div>
+            <div class="min-w-0">
+              <h1 class="font-bold text-sm sm:text-base tracking-tight text-slate-900 dark:text-white truncate">CV-Exercise Paper Digest</h1>
+              <p class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 truncate">심혈관·운동생리 주간 논문 다이제스트</p>
+            </div>
+          </div>
+
+          <!-- Prominent Auto-Update Status Pill -->
+          <div id="auto-update-pill" class="hidden inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border border-indigo-200/80 dark:border-indigo-800/60">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            <span id="auto-update-pill-text">주간 자동 업데이트</span>
+          </div>
+        </div>
+
+        <!-- Controls -->
+        <div class="flex flex-wrap items-center gap-2">
+          <!-- View Toggle -->
+          <div class="inline-flex rounded-xl bg-slate-100 dark:bg-slate-800/90 p-1 border border-slate-200/70 dark:border-slate-700/70" role="group" aria-label="보기 형식 전환">
+            <button id="btn-view-table" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold transition-all flex items-center gap-1.5 cursor-pointer">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M3 14h18m-9-4v8m-7 0h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+              <span>표 보기</span>
+            </button>
+            <button id="btn-view-card" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold transition-all flex items-center gap-1.5 cursor-pointer">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg>
+              <span>카드 보기</span>
+            </button>
+          </div>
+
+          <!-- Timeframe -->
+          <select id="timeframe-select" aria-label="실시간 검색 기간" class="text-xs font-medium bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-2.5 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500/30 cursor-pointer">
+            <option value="7" selected>최근 7일</option>
+            <option value="14">최근 14일</option>
+            <option value="30">최근 30일</option>
+          </select>
+
+          <!-- Fetch Live -->
+          <button id="btn-fetch-live" class="inline-flex items-center gap-1.5 bg-brand-indigo hover:bg-brand-indigoHover text-white text-xs font-semibold px-3.5 py-2 rounded-xl shadow-sm transition-all active:scale-[0.98] cursor-pointer">
+            <svg id="fetch-spinner" class="w-3.5 h-3.5 hidden animate-spin" fill="none" viewBox="0 0 24 24">
+              <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+              <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"></path>
+            </svg>
+            <svg id="fetch-icon" class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+            </svg>
+            <span>실시간 수집</span>
+          </button>
+
+          <!-- Settings -->
+          <button id="btn-open-settings" title="설정, JSON 불러오기 및 API 키" class="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><circle cx="12" cy="12" r="3"/>
+            </svg>
+          </button>
+
+          <!-- Theme Toggle -->
+          <button id="btn-theme-toggle" title="다크/라이트 모드 전환" class="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-sm transition-colors cursor-pointer">
+            <span id="theme-icon">🌙</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Row 2: Tabs (Desktop), Search, Batch AI, CSV Export -->
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-2.5">
+        <div class="flex flex-1 flex-wrap sm:flex-nowrap items-center gap-2">
+          <!-- Desktop Filter Tabs -->
+          <div class="hidden sm:inline-flex rounded-xl bg-slate-100 dark:bg-slate-800/90 p-1 border border-slate-200/70 dark:border-slate-700/70 shrink-0" role="tablist">
+            <button data-tab="all" class="tab-btn px-3 py-1 rounded-lg text-xs font-semibold transition-all cursor-pointer">
+              전체 <span id="tab-count-all" class="ml-1 opacity-70">0</span>
+            </button>
+            <button data-tab="unread" class="tab-btn px-3 py-1 rounded-lg text-xs font-semibold transition-all cursor-pointer">
+              안 읽은 논문 <span id="tab-count-unread" class="ml-1 opacity-70">0</span>
+            </button>
+            <button data-tab="bookmarks" class="tab-btn px-3 py-1 rounded-lg text-xs font-semibold transition-all cursor-pointer">
+              ★ 북마크 <span id="tab-count-bookmarks" class="ml-1 opacity-70">0</span>
+            </button>
+          </div>
+
+          <!-- Search Input -->
+          <div class="relative flex-1 min-w-[200px]">
+            <svg class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+            <input id="search-input" type="text" placeholder="한글·영문 제목, 저널, 저자, 요약, 초록 검색..." class="w-full pl-9 pr-3 py-1.5 text-xs sm:text-sm rounded-xl bg-slate-100/90 dark:bg-slate-800/80 border border-transparent focus:border-indigo-500/50 focus:bg-white dark:focus:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 transition-all" />
+          </div>
+        </div>
+
+        <!-- Secondary Actions: Batch AI & CSV Export -->
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="btn-batch-ai" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/50 text-indigo-700 dark:text-indigo-300 border border-indigo-200/80 dark:border-indigo-800/60 hover:bg-indigo-100 dark:hover:bg-indigo-900/50 transition-colors cursor-pointer">
+            <span id="batch-ai-text">✨ 미요약 상위 5편 AI 요약</span>
+          </button>
+
+          <button id="btn-export-csv" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-200/80 dark:border-emerald-800/50 hover:bg-emerald-100 dark:hover:bg-emerald-900/40 transition-colors cursor-pointer">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            <span>CSV 내보내기</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Row 3: Keyword Filter Chips -->
+      <div id="chip-container" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="max-w-[1440px] mx-auto px-4 sm:px-6 py-5 pb-safe space-y-4">
+
+    <!-- Friendly Info Banner (when ./papers.json is not found) -->
+    <div id="info-banner" class="hidden p-4 rounded-2xl bg-indigo-50/90 dark:bg-indigo-950/40 border border-indigo-200/80 dark:border-indigo-800/60 text-indigo-950 dark:text-indigo-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div class="flex items-start gap-2.5 text-xs sm:text-sm">
+        <span class="text-base leading-none mt-0.5">ℹ️</span>
+        <div class="space-y-1">
+          <p class="font-bold">미리 생성된 <code class="px-1 py-0.5 rounded bg-indigo-100 dark:bg-indigo-900/70 text-[11px]">./papers.json</code>을 찾지 못해 내장 예시 논문을 표시합니다.</p>
+          <p class="text-xs text-indigo-800/90 dark:text-indigo-200/80 leading-relaxed">
+            GitHub Pages에 배포하고 첫 GitHub Actions 워크플로우가 실행되면 매주 최신 논문이 자동 표시됩니다. 지금 바로 실시간 논문을 수집하거나 로컬 JSON 파일을 불러와 테스트할 수 있습니다.
+          </p>
+        </div>
+      </div>
+      <div class="flex flex-wrap items-center gap-2 shrink-0">
+        <button id="btn-info-fetch-live" class="px-3 py-1.5 rounded-xl bg-brand-indigo hover:bg-brand-indigoHover text-white text-xs font-semibold cursor-pointer">🔄 실시간 논문 수집</button>
+        <button id="btn-info-load-local" class="px-3 py-1.5 rounded-xl bg-white dark:bg-slate-800 border border-indigo-200 dark:border-indigo-700 text-indigo-700 dark:text-indigo-200 text-xs font-semibold hover:bg-indigo-50 dark:hover:bg-slate-700 cursor-pointer">📂 로컬 JSON 불러오기</button>
+        <button id="btn-close-info" class="p-1.5 rounded-lg hover:bg-indigo-200/50 dark:hover:bg-indigo-800/50 text-indigo-700 dark:text-indigo-300 cursor-pointer" aria-label="안내 닫기">✕</button>
+      </div>
+    </div>
+
+    <!-- Visible Error Alert Banner (for AI / Network Errors) -->
+    <div id="error-banner" class="hidden p-4 rounded-2xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-800/70 text-rose-900 dark:text-rose-200 flex items-start justify-between gap-3">
+      <div class="flex items-start gap-2.5 text-xs sm:text-sm">
+        <span class="text-base leading-none mt-0.5">⚠️</span>
+        <div class="space-y-1">
+          <p id="error-banner-title" class="font-bold">오류가 발생했습니다</p>
+          <p id="error-banner-msg" class="text-xs opacity-90 leading-relaxed"></p>
+          <div class="pt-1 flex flex-wrap gap-2">
+            <button id="btn-error-open-settings" class="px-2.5 py-1 rounded-lg bg-rose-600 hover:bg-rose-700 text-white text-xs font-semibold cursor-pointer">⚙️ 설정에서 API 키 확인하기</button>
+          </div>
+        </div>
+      </div>
+      <button id="btn-close-error" class="p-1 rounded-lg hover:bg-rose-200/50 dark:hover:bg-rose-800/50 text-rose-700 dark:text-rose-300 cursor-pointer" aria-label="오류 닫기">✕</button>
+    </div>
+
+    <!-- Status Summary Bar -->
+    <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
+      <div class="flex items-center gap-2">
+        <span id="status-count" class="font-semibold text-slate-700 dark:text-slate-200">총 0편</span>
+        <span>·</span>
+        <span id="status-source">papers.json 확인 중...</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <button id="btn-reload-json" class="text-xs underline hover:text-indigo-600 dark:hover:text-indigo-400 cursor-pointer">papers.json 다시 불러오기</button>
+        <button id="btn-load-demo" class="text-xs underline hover:text-slate-800 dark:hover:text-slate-200 cursor-pointer">예시 데이터</button>
+      </div>
+    </div>
+
+    <!-- Loading Skeleton -->
+    <div id="loading-skeleton" class="hidden space-y-3">
+      <div class="h-12 rounded-xl bg-slate-200/70 dark:bg-slate-800/70 animate-pulse"></div>
+      <div class="h-16 rounded-xl bg-slate-200/50 dark:bg-slate-800/50 animate-pulse"></div>
+      <div class="h-16 rounded-xl bg-slate-200/50 dark:bg-slate-800/50 animate-pulse"></div>
+      <div class="h-16 rounded-xl bg-slate-200/50 dark:bg-slate-800/50 animate-pulse"></div>
+    </div>
+
+    <!-- TABLE VIEW (Default) -->
+    <section id="table-view-container" class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 shadow-sm overflow-hidden">
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse min-w-[1040px]">
+          <thead>
+            <tr class="bg-slate-50/90 dark:bg-slate-800/60 border-b border-slate-200/80 dark:border-slate-800 text-[11px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+              <th class="py-3 px-3 w-20 text-center">상태</th>
+              <th class="py-3 px-3 w-32">
+                <button data-sort="published_date" class="sort-btn inline-flex items-center gap-1 hover:text-slate-900 dark:hover:text-white cursor-pointer">
+                  <span>발행일 &amp; 출처</span><span class="sort-indicator" data-col="published_date">↓</span>
+                </button>
+              </th>
+              <th class="py-3 px-3 w-48">
+                <button data-sort="journal" class="sort-btn inline-flex items-center gap-1 hover:text-slate-900 dark:hover:text-white cursor-pointer">
+                  <span>저널 &amp; 저자</span><span class="sort-indicator" data-col="journal"></span>
+                </button>
+              </th>
+              <th class="py-3 px-3 w-[34%]">
+                <button data-sort="title" class="sort-btn inline-flex items-center gap-1 hover:text-slate-900 dark:hover:text-white cursor-pointer">
+                  <span>논문 제목 (한글 · 영문) &amp; 키워드</span><span class="sort-indicator" data-col="title"></span>
+                </button>
+              </th>
+              <th class="py-3 px-3">AI 1줄 핵심 결론</th>
+              <th class="py-3 px-3 w-24 text-right">원문</th>
+            </tr>
+          </thead>
+          <tbody id="papers-table-body" class="divide-y divide-slate-100 dark:divide-slate-800/80 text-xs sm:text-[13px]">
+            <!-- Rows rendered by JS -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- CARD VIEW -->
+    <section id="card-view-container" class="hidden grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
+      <!-- Cards rendered by JS -->
+    </section>
+
+    <!-- Empty State -->
+    <div id="empty-state" class="hidden py-16 text-center space-y-2 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800">
+      <p class="text-sm font-bold text-slate-700 dark:text-slate-200">조건에 맞는 논문이 없습니다</p>
+      <p class="text-xs text-slate-500 dark:text-slate-400">검색어·필터를 초기화하거나 상단의 실시간 수집 버튼을 눌러보세요.</p>
+    </div>
+  </main>
+
+  <!-- Mobile Bottom Navigation Bar (iPhone optimized) -->
+  <nav class="sm:hidden fixed bottom-0 inset-x-0 z-30 glass-bar border-t border-slate-200/80 dark:border-slate-800/80 px-4 py-2 flex items-center justify-around" style="padding-bottom: max(0.5rem, env(safe-area-inset-bottom));">
+    <button data-tab="all" class="mobile-tab-btn flex flex-col items-center gap-0.5 px-3 py-1 rounded-xl text-[11px] font-semibold cursor-pointer">
+      <span>📄</span><span>전체</span>
+    </button>
+    <button data-tab="unread" class="mobile-tab-btn flex flex-col items-center gap-0.5 px-3 py-1 rounded-xl text-[11px] font-semibold cursor-pointer">
+      <span>🆕</span><span>안 읽음</span>
+    </button>
+    <button data-tab="bookmarks" class="mobile-tab-btn flex flex-col items-center gap-0.5 px-3 py-1 rounded-xl text-[11px] font-semibold cursor-pointer">
+      <span>★</span><span>북마크</span>
+    </button>
+  </nav>
+
+  <!-- PAPER DETAIL MODAL -->
+  <div id="detail-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-slate-950/60 backdrop-blur-sm">
+    <div class="bg-white dark:bg-slate-900 w-full max-w-3xl max-h-[90vh] rounded-2xl border border-slate-200 dark:border-slate-800 shadow-2xl flex flex-col overflow-hidden">
+      <div class="px-5 py-4 border-b border-slate-200/80 dark:border-slate-800 flex items-center justify-between gap-3">
+        <div id="detail-badges" class="flex flex-wrap items-center gap-1.5"></div>
+        <button id="btn-close-detail" class="p-1.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500 cursor-pointer" aria-label="닫기">✕</button>
+      </div>
+      <div id="detail-body" class="p-5 sm:p-6 overflow-y-auto space-y-5 text-sm"></div>
+      <div id="detail-footer" class="px-5 py-3.5 border-t border-slate-200/80 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/90 flex flex-wrap items-center justify-between gap-2"></div>
+    </div>
+  </div>
+
+  <!-- SETTINGS MODAL -->
+  <div id="settings-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-slate-950/60 backdrop-blur-sm">
+    <div class="bg-white dark:bg-slate-900 w-full max-w-lg rounded-2xl border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden">
+      <div class="px-5 py-4 border-b border-slate-200/80 dark:border-slate-800 flex items-center justify-between">
+        <h2 class="font-bold text-base">⚙️ 설정 및 데이터 관리</h2>
+        <button id="btn-close-settings" class="p-1.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500 cursor-pointer" aria-label="닫기">✕</button>
+      </div>
+      <div class="p-5 space-y-5 text-xs sm:text-sm max-h-[80vh] overflow-y-auto">
+
+        <!-- papers.json Management -->
+        <div class="p-3.5 rounded-xl bg-indigo-50/70 dark:bg-indigo-950/30 border border-indigo-200/70 dark:border-indigo-800/50 space-y-2.5">
+          <p class="font-bold text-indigo-950 dark:text-indigo-200">📦 주간 자동 업데이트 파일 (papers.json)</p>
+          <p class="text-xs text-indigo-900/80 dark:text-indigo-200/80 leading-relaxed">
+            GitHub Actions가 생성한 <code class="px-1 py-0.5 rounded bg-white/80 dark:bg-slate-800">./papers.json</code>을 불러와 열람할 때는 <strong>Gemini API 키가 전혀 필요하지 않습니다.</strong>
+          </p>
+          <div class="flex flex-wrap gap-2 pt-1">
+            <button id="btn-settings-reload-json" class="px-3 py-1.5 rounded-xl bg-brand-indigo hover:bg-brand-indigoHover text-white text-xs font-semibold cursor-pointer">🔄 ./papers.json 다시 불러오기</button>
+            <button id="btn-settings-import-json" class="px-3 py-1.5 rounded-xl bg-white dark:bg-slate-800 border border-indigo-200 dark:border-indigo-700 text-indigo-700 dark:text-indigo-200 text-xs font-semibold hover:bg-indigo-50 cursor-pointer">📂 로컬 JSON 파일 테스트</button>
+          </div>
+        </div>
+
+        <!-- Optional Gemini API Key -->
+        <div class="space-y-2">
+          <label for="input-api-key" class="block font-bold text-slate-800 dark:text-slate-100">Gemini API Key (선택 사항 — 실시간 수집 논문 요약용)</label>
+          <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+            <strong>실시간 수집</strong>으로 가져온 미요약 논문을 브라우저에서 즉시 AI 요약할 때만 사용됩니다. 키는 본인 기기의 <code class="px-1 py-0.5 rounded bg-slate-100 dark:bg-slate-800">localStorage</code>에만 저장됩니다.
+          </p>
+          <div class="flex gap-2">
+            <input id="input-api-key" type="password" placeholder="AIzaSy... (미입력 시 기본 환경 키 사용)" class="flex-1 px-3 py-2 rounded-xl text-xs bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500/30" />
+            <button id="btn-save-api-key" class="px-4 py-2 rounded-xl bg-brand-navy dark:bg-brand-indigo text-white text-xs font-semibold hover:opacity-90 cursor-pointer">저장</button>
+          </div>
+        </div>
+
+        <!-- PWA Guide -->
+        <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70 space-y-1.5 text-xs">
+          <p class="font-bold text-slate-800 dark:text-slate-100">📱 아이폰 &amp; 💻 맥북 앱 설치 방법</p>
+          <p class="text-slate-600 dark:text-slate-300">• <strong>아이폰 Safari:</strong> 하단 공유(↑) → <strong>홈 화면에 추가</strong></p>
+          <p class="text-slate-600 dark:text-slate-300">• <strong>맥북 Safari:</strong> 상단 메뉴 <strong>파일</strong> → <strong>Dock에 추가...</strong></p>
+        </div>
+
+        <!-- Cache Reset -->
+        <div class="pt-2 border-t border-slate-200/80 dark:border-slate-800 flex items-center justify-between">
+          <span class="text-xs text-slate-500 dark:text-slate-400">북마크, 읽음 기록, 브라우저 요약 캐시 초기화</span>
+          <button id="btn-clear-cache" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-rose-50 dark:bg-rose-950/40 text-rose-600 dark:text-rose-400 border border-rose-200 dark:border-rose-800/60 hover:bg-rose-100 cursor-pointer">캐시 초기화</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="fixed bottom-16 sm:bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <script>
+    // =========================================================================
+    // 1. PWA Manifest Injection
+    // =========================================================================
+    (function injectManifest() {
+      const manifest = {
+        name: "CV-Exercise Paper Digest",
+        short_name: "CV-Exercise",
+        description: "심혈관·운동생리 주간 논문 다이제스트",
+        start_url: ".",
+        display: "standalone",
+        background_color: "#0F172A",
+        theme_color: "#4F46E5"
+      };
+      const blob = new Blob([JSON.stringify(manifest)], { type: 'application/manifest+json' });
+      const link = document.createElement('link');
+      link.rel = 'manifest';
+      link.href = URL.createObjectURL(blob);
+      document.head.appendChild(link);
+    })();
+
+    // =========================================================================
+    // 2. Constants, Keywords & Built-in Sample Dataset (with Pre-generated AI Summaries)
+    // =========================================================================
+    const STORAGE_KEYS = {
+      BOOKMARKS: 'cv_digest_bookmarks_v3',
+      READ: 'cv_digest_read_v3',
+      SUMMARIES: 'cv_digest_summaries_v3',
+      THEME: 'cv_digest_theme_v3',
+      API_KEY: 'cv_digest_gemini_api_key_v3',
+      VIEW_MODE: 'cv_digest_view_mode_v3'
+    };
+
+    const KEYWORD_DEFINITIONS = [
+      { id: 'all', label: '전체', terms: [] },
+      { id: 'endothelial', label: 'Endothelial Function', terms: ['endothelial', 'fmd', 'flow-mediated', 'nitric oxide'] },
+      { id: 'stiffness', label: 'Arterial Stiffness', terms: ['arterial stiffness', 'pwv', 'pulse wave velocity', 'compliance'] },
+      { id: 'cardiac', label: 'Cardiac Function', terms: ['cardiac', 'ventricular', 'ejection fraction', 'diastolic', 'myocardial', 'heart'] },
+      { id: 'hiit', label: 'HIIT / Exercise', terms: ['hiit', 'high-intensity', 'interval', 'exercise', 'physical activity', 'aerobic', 'resistance'] },
+      { id: 'aging', label: 'Aging / Older', terms: ['aging', 'ageing', 'older', 'elderly', 'aged'] },
+      { id: 'diabetes', label: 'Diabetes', terms: ['diabetes', 'diabetic', 't2dm', 'glycemic', 'insulin'] },
+      { id: 'hypertension', label: 'Hypertension', terms: ['hypertension', 'hypertensive', 'blood pressure'] },
+      { id: 'obesity', label: 'Obesity / MetS', terms: ['obesity', 'obese', 'overweight', 'metabolic syndrome', 'adiposity'] }
+    ];
+
+    const DEMO_PAPERS = [
+      {
+        id: 'demo-1',
+        source: 'PubMed',
+        title: 'High-Intensity Interval Training Versus Moderate-Intensity Continuous Training on Brachial Artery Flow-Mediated Dilation and Arterial Stiffness in Older Adults With Hypertension: A Randomized Controlled Trial',
+        authors: 'Kim JH, Park SY, Lee MJ et al.',
+        journal: 'Hypertension',
+        published_date: '2026-12-22',
+        doi: '10.1161/HYPERTENSIONAHA.126.00012',
+        url: 'https://pubmed.ncbi.nlm.nih.gov/',
+        abstract: 'Background: Aging and hypertension synergistically impair vascular endothelial function and accelerate central arterial stiffening. Objective: We compared 12 weeks of supervised HIIT versus MICT on brachial artery FMD and carotid-femoral PWV in 96 older adults (68.4 ± 4.2 years) with stage 1-2 hypertension. Results: HIIT significantly increased FMD (+2.4%, P < 0.001) and reduced cfPWV (-1.1 m/s, P < 0.001), showing greater improvements in FMD (+0.9%, P = 0.02) and 24-h SBP (-4.2 mmHg, P = 0.03) than MICT. Conclusion: 12 weeks of HIIT is superior to MICT for improving vascular endothelial function and attenuating arterial stiffness in older hypertensive adults.',
+        keywords: ['endothelial function', 'arterial stiffness', 'HIIT', 'older adults', 'hypertension'],
+        ai_summary: {
+          korean_title: '고혈압 노인에서 고강도 인터벌 트레이닝(HIIT)과 중강도 지속 운동이 혈관 내피기능 및 동맥경직도에 미치는 효과: 무작위 대조시험',
+          one_line_summary: '12주 HIIT는 고혈압 노인의 상완동맥 FMD(+2.4%)와 cfPWV(-1.1 m/s)를 중강도 지속 운동보다 유의하게 더 개선했습니다.',
+          objective: '노화와 고혈압이 동반된 고령자에서 12주간 감독하 고강도 인터벌 트레이닝(HIIT)과 중강도 지속 운동(MICT)이 혈관 내피기능(FMD) 및 중심 동맥경직도(cfPWV)에 미치는 효과를 비교 검증하고자 했습니다.',
+          methodology: '1~2기 고혈압 노인 96명(평균 68.4±4.2세)을 HIIT군과 MICT군으로 무작위 배정하여 12주간 운동 중재를 시행하고, 중재 전후 상완동맥 FMD, cfPWV, 24시간 활동혈압을 측정했습니다.',
+          key_findings: '',
+          key_results: 'HIIT군에서 FMD +2.4%(P<0.001), cfPWV -1.1 m/s(P<0.001)의 유의한 개선이 나타났으며, MICT군 대비 FMD(+0.9%, P=0.02)와 24시간 수축기혈압(-4.2 mmHg, P=0.03)에서 더 큰 향상 폭을 보였습니다.',
+          conclusion: '12주간의 감독하 HIIT는 고혈압 노인의 혈관 내피기능 회복과 동맥경직도 완화에 있어 중강도 지속 운동보다 우수한 운동 처방 전략입니다.'
+        }
+      },
+      {
+        id: 'demo-2',
+        source: 'PubMed',
+        title: 'Combined Aerobic and Resistance Exercise Improves Left Ventricular Diastolic Function and Endothelial Nitric Oxide Bioavailability in Adults With Type 2 Diabetes and Obesity',
+        authors: 'Martinez-Gomez D, Chen L, Patel R et al.',
+        journal: 'Journal of Applied Physiology',
+        published_date: '2026-12-19',
+        doi: '10.1152/japplphysiol.00412.2026',
+        url: 'https://pubmed.ncbi.nlm.nih.gov/',
+        abstract: 'Type 2 diabetes mellitus and obesity are associated with subclinical left ventricular diastolic dysfunction and endothelial impairment. Seventy-four adults with T2DM and obesity (BMI 33.2 kg/m2) completed a 16-week combined aerobic and resistance exercise program. Post-intervention, the exercise group showed reduced E/e\' ratio (-1.8, P = 0.004), improved global longitudinal strain (-1.4%, P = 0.01), and a 28% increase in plasma nitrite alongside a 0.7% drop in HbA1c.',
+        keywords: ['cardiac function', 'endothelial function', 'exercise', 'diabetes', 'obesity'],
+        ai_summary: {
+          korean_title: '제2형 당뇨병 및 비만 성인에서 유산소·저항 복합 운동이 좌심실 이완기능과 내피 산화질소 생체이용률에 미치는 영향',
+          one_line_summary: '16주 복합 운동은 당뇨·비만 성인의 좌심실 이완기능(E/e\' -1.8)과 혈장 아질산염(+28%)을 유의하게 향상시켰습니다.',
+          objective: '제2형 당뇨병과 비만을 동반한 성인에서 16주 유산소·저항 복합 운동이 무증상 좌심실 이완기능 장애와 혈관 내피 산화질소(NO) 생체이용률을 개선하는지 규명하고자 했습니다.',
+          methodology: '제2형 당뇨병 및 비만 성인 74명(평균 BMI 33.2 kg/m²)을 대상으로 16주간 유산소·저항 복합 운동 프로그램을 적용하고, 심초음파(E/e\', GLS), 혈장 아질산염(nitrite), HbA1c를 평가했습니다.',
+          key_results: '복합 운동 후 E/e\' 비율이 -1.8(P=0.004) 감소하고 좌심실 종축 변형률(GLS)이 -1.4%(P=0.01) 개선되었으며, 혈장 nitrite 28% 증가 및 HbA1c 0.7% 감소가 동반되었습니다.',
+          conclusion: '유산소·저항 복합 운동은 혈당 조절과 NO 생체이용률 증진을 통해 당뇨병·비만 환자의 초기 심근 이완기능 저하를 효과적으로 역전시킬 수 있습니다.'
+        }
+      },
+      {
+        id: 'demo-3',
+        source: 'OpenAlex',
+        title: 'Habitual Physical Activity Volume, Sedentary Time, and Longitudinal Progression of Arterial Stiffness in Metabolic Syndrome: A 5-Year Cohort Analysis',
+        authors: 'Sato K, Lindholm E, Ross R',
+        journal: 'European Journal of Preventive Cardiology',
+        published_date: '2026-12-16',
+        doi: '10.1093/eurjpc/zwae398',
+        url: 'https://openalex.org/',
+        abstract: 'Among 1,420 participants with metabolic syndrome (mean age 59.1 years), replacing 30 min/day of sedentary time with moderate-to-vigorous physical activity was associated with a 0.42 m/s slower 5-year increase in baPWV (P < 0.001), independent of antihypertensive medications. Sustaining daily MVPA significantly slows vascular aging in metabolic syndrome.',
+        keywords: ['physical activity', 'arterial stiffness', 'metabolic syndrome', 'aging'],
+        ai_summary: {
+          korean_title: '대사증후군 환자에서 일상 신체활동량 및 좌식시간과 동맥경직도 5년 진행 속도의 종단적 연관성',
+          one_line_summary: '좌식시간 30분을 중·고강도 신체활동(MVPA)으로 대체하면 대사증후군 환자의 5년 baPWV 증가 속도가 0.42 m/s 둔화됩니다.',
+          objective: '대사증후군 성인에서 일상 신체활동량과 좌식시간이 5년간의 동맥경직도(baPWV) 진행 속도에 미치는 종단적 영향을 분석하고자 했습니다.',
+          methodology: '대사증후군 코호트 참여자 1,420명(평균 59.1세)을 5년간 추적 관찰하고, 등시간 대체 분석(isotemporal substitution)을 통해 좌식시간을 MVPA로 대체했을 때의 baPWV 변화량을 추정했습니다.',
+          key_results: '하루 30분의 좌식시간을 중·고강도 신체활동(MVPA)으로 대체할 경우 항고혈압제 복용 여부와 무관하게 5년 baPWV 증가 폭이 0.42 m/s 유의하게 둔화되었습니다(P<0.001).',
+          conclusion: '대사증후군 환자에서 매일 30분 이상 좌식시간을 MVPA로 전환하는 생활습관 유지가 장기적인 혈관 노화와 동맥경화 진행을 늦추는 데 핵심적입니다.'
+        }
+      }
+    ];
+
+    // =========================================================================
+    // 3. Application State
+    // =========================================================================
+    const state = {
+      papers: [],
+      dataMode: 'loading', // 'auto-json' | 'local-json' | 'live' | 'demo'
+      updatedAt: '',
+      totalCountMeta: 0,
+      viewMode: localStorage.getItem(STORAGE_KEYS.VIEW_MODE) || 'table',
+      activeTab: 'all', // 'all' | 'unread' | 'bookmarks'
+      sortCol: 'published_date',
+      sortDir: 'desc',
+      activeChip: 'all',
+      searchQuery: '',
+      bookmarks: new Set(JSON.parse(localStorage.getItem(STORAGE_KEYS.BOOKMARKS) || '[]')),
+      readIds: new Set(JSON.parse(localStorage.getItem(STORAGE_KEYS.READ) || '[]')),
+      localSummaries: JSON.parse(localStorage.getItem(STORAGE_KEYS.SUMMARIES) || '{}'),
+      summarizingIds: new Set(),
+      isFetching: false,
+      isBatchSummarizing: false,
+      selectedPaperId: null
+    };
+
+    // =========================================================================
+    // 4. DOM References
+    // =========================================================================
+    const el = {
+      localJsonInput: document.getElementById('local-json-input'),
+      autoUpdatePill: document.getElementById('auto-update-pill'),
+      autoUpdatePillText: document.getElementById('auto-update-pill-text'),
+      btnViewTable: document.getElementById('btn-view-table'),
+      btnViewCard: document.getElementById('btn-view-card'),
+      timeframeSelect: document.getElementById('timeframe-select'),
+      btnFetchLive: document.getElementById('btn-fetch-live'),
+      fetchSpinner: document.getElementById('fetch-spinner'),
+      fetchIcon: document.getElementById('fetch-icon'),
+      searchInput: document.getElementById('search-input'),
+      btnBatchAi: document.getElementById('btn-batch-ai'),
+      batchAiText: document.getElementById('batch-ai-text'),
+      btnExportCsv: document.getElementById('btn-export-csv'),
+      chipContainer: document.getElementById('chip-container'),
+      infoBanner: document.getElementById('info-banner'),
+      errorBanner: document.getElementById('error-banner'),
+      errorBannerTitle: document.getElementById('error-banner-title'),
+      errorBannerMsg: document.getElementById('error-banner-msg'),
+      statusCount: document.getElementById('status-count'),
+      statusSource: document.getElementById('status-source'),
+      loadingSkeleton: document.getElementById('loading-skeleton'),
+      tableViewContainer: document.getElementById('table-view-container'),
+      papersTableBody: document.getElementById('papers-table-body'),
+      cardViewContainer: document.getElementById('card-view-container'),
+      emptyState: document.getElementById('empty-state'),
+      detailModal: document.getElementById('detail-modal'),
+      detailBadges: document.getElementById('detail-badges'),
+      detailBody: document.getElementById('detail-body'),
+      detailFooter: document.getElementById('detail-footer'),
+      settingsModal: document.getElementById('settings-modal'),
+      inputApiKey: document.getElementById('input-api-key'),
+      toastContainer: document.getElementById('toast-container')
+    };
+
+    // =========================================================================
+    // 5. Utilities & Schema Normalization
+    // =========================================================================
+    function escapeHtml(str = '') {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function showToast(msg, type = 'info') {
+      const div = document.createElement('div');
+      const styles = {
+        info: 'bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900',
+        success: 'bg-emerald-600 text-white',
+        error: 'bg-rose-600 text-white'
+      };
+      div.className = `pointer-events-auto px-4 py-2.5 rounded-xl text-xs font-semibold shadow-lg transition-all duration-300 translate-y-2 opacity-0 ${styles[type] || styles.info}`;
+      div.textContent = msg;
+      el.toastContainer.appendChild(div);
+      requestAnimationFrame(() => div.classList.remove('translate-y-2', 'opacity-0'));
+      setTimeout(() => {
+        div.classList.add('translate-y-2', 'opacity-0');
+        setTimeout(() => div.remove(), 300);
+      }, 3200);
+    }
+
+    function showErrorBanner(title, msg) {
+      el.errorBannerTitle.textContent = title;
+      el.errorBannerMsg.textContent = msg;
+      el.errorBanner.classList.remove('hidden');
+    }
+
+    function hideErrorBanner() {
+      el.errorBanner.classList.add('hidden');
+    }
+
+    function saveState() {
+      localStorage.setItem(STORAGE_KEYS.BOOKMARKS, JSON.stringify([...state.bookmarks]));
+      localStorage.setItem(STORAGE_KEYS.READ, JSON.stringify([...state.readIds]));
+      localStorage.setItem(STORAGE_KEYS.SUMMARIES, JSON.stringify(state.localSummaries));
+      localStorage.setItem(STORAGE_KEYS.VIEW_MODE, state.viewMode);
+    }
+
+    function getSummaryForPaper(paper) {
+      return state.localSummaries[paper.id] || paper.ai_summary || null;
+    }
+
+    function getMatchedKeywords(paper) {
+      if (Array.isArray(paper.keywords) && paper.keywords.length > 0) {
+        return paper.keywords;
+      }
+      const text = `${paper.title} ${paper.abstract || ''}`.toLowerCase();
+      return KEYWORD_DEFINITIONS
+        .filter(k => k.id !== 'all' && k.terms.some(t => text.includes(t)))
+        .map(k => k.label);
+    }
+
+    function normalizePaper(raw) {
+      const ai = raw.ai_summary || null;
+      return {
+        id: String(raw.id || Math.random().toString(36).slice(2)),
+        source: raw.source || (Array.isArray(raw.sources) ? raw.sources[0] : 'PubMed'),
+        title: raw.title || 'Untitled',
+        authors: raw.authors || '저자 정보 없음',
+        journal: raw.journal || 'Journal',
+        published_date: raw.published_date || raw.pubDate || '',
+        doi: raw.doi || '',
+        url: raw.url || (raw.doi ? `https://doi.org/${raw.doi}` : '#'),
+        abstract: raw.abstract || '',
+        keywords: Array.isArray(raw.keywords) ? raw.keywords : [],
+        ai_summary: ai ? {
+          korean_title: ai.korean_title || ai.koreanTitle || '',
+          one_line_summary: ai.one_line_summary || ai.oneLineSummary || '',
+          objective: ai.objective || '',
+          methodology: ai.methodology || ai.methods || '',
+          key_results: ai.key_results || ai.key_findings || ai.results || '',
+          conclusion: ai.conclusion || ai.clinical_implication || ai.implications || ''
+        } : null
+      };
+    }
+
+    function initTheme() {
+      const saved = localStorage.getItem(STORAGE_KEYS.THEME);
+      const isDark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.classList.toggle('dark', isDark);
+      document.getElementById('theme-icon').textContent = isDark ? '☀️' : '🌙';
+    }
+
+    function toggleTheme() {
+      const isDark = !document.documentElement.classList.contains('dark');
+      document.documentElement.classList.toggle('dark', isDark);
+      localStorage.setItem(STORAGE_KEYS.THEME, isDark ? 'dark' : 'light');
+      document.getElementById('theme-icon').textContent = isDark ? '☀️' : '🌙';
+    }
+
+    // =========================================================================
+    // 6. Auto-load './papers.json' & Local JSON Import
+    // =========================================================================
+    function applyJsonDataset(data, mode = 'auto-json') {
+      const rawPapers = Array.isArray(data) ? data : (Array.isArray(data?.papers) ? data.papers : []);
+      state.papers = rawPapers.map(normalizePaper);
+      state.dataMode = mode;
+      state.updatedAt = data?.updated_at || new Date().toISOString().slice(0, 10);
+      state.totalCountMeta = data?.total_count ?? state.papers.length;
+
+      el.infoBanner.classList.add('hidden');
+      hideErrorBanner();
+
+      if (mode === 'auto-json') {
+        el.autoUpdatePillText.textContent = `주간 자동 업데이트: ${state.updatedAt} (${state.totalCountMeta}편)`;
+        el.autoUpdatePill.classList.remove('hidden');
+        el.statusSource.textContent = `GitHub Actions 자동 생성 (papers.json · ${state.updatedAt})`;
+      } else if (mode === 'local-json') {
+        el.autoUpdatePillText.textContent = `로컬 JSON 불러옴: ${state.updatedAt} (${state.totalCountMeta}편)`;
+        el.autoUpdatePill.classList.remove('hidden');
+        el.statusSource.textContent = `로컬 papers.json 파일 (${state.updatedAt})`;
+      }
+      render();
+    }
+
+    async function loadAutoPapersJson(showToastOnSuccess = false) {
+      el.loadingSkeleton.classList.remove('hidden');
+      el.tableViewContainer.classList.add('hidden');
+      el.cardViewContainer.classList.add('hidden');
+      el.emptyState.classList.add('hidden');
+
+      try {
+        const res = await fetch(`./papers.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        if (!data || (!Array.isArray(data.papers) && !Array.isArray(data))) {
+          throw new Error('유효한 papers.json 형식이 아닙니다.');
+        }
+        el.loadingSkeleton.classList.add('hidden');
+        applyJsonDataset(data, 'auto-json');
+        if (showToastOnSuccess) showToast(`papers.json (${state.papers.length}편)을 불러왔습니다.`, 'success');
+      } catch (err) {
+        // Graceful fallback to built-in sample papers with friendly info banner
+        el.loadingSkeleton.classList.add('hidden');
+        el.autoUpdatePill.classList.add('hidden');
+        el.infoBanner.classList.remove('hidden');
+        state.papers = DEMO_PAPERS.map(normalizePaper);
+        state.dataMode = 'demo';
+        el.statusSource.textContent = '내장 예시 논문 표시 중 (papers.json 미감지)';
+        render();
+      }
+    }
+
+    function handleLocalJsonFile(file) {
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = e => {
+        try {
+          const parsed = JSON.parse(e.target.result);
+          applyJsonDataset(parsed, 'local-json');
+          closeSettingsModal();
+          showToast(`로컬 JSON 파일에서 논문 ${state.papers.length}편을 불러왔습니다.`, 'success');
+        } catch (err) {
+          showErrorBanner('로컬 JSON 파일 해석 실패', '올바른 papers.json 형식인지 확인해 주세요.');
+        }
+      };
+      reader.readAsText(file, 'utf-8');
+    }
+
+    // =========================================================================
+    // 7. Live API Fetching (PubMed + OpenAlex)
+    // =========================================================================
+    async function fetchFromPubMed(days) {
+      const cv = '("endothelial function"[Title/Abstract] OR "arterial stiffness"[Title/Abstract] OR "cardiac function"[Title/Abstract])';
+      const ex = '("exercise"[Title/Abstract] OR "physical activity"[Title/Abstract] OR "HIIT"[Title/Abstract] OR "high-intensity interval training"[Title/Abstract])';
+      const pop = '("aging"[Title/Abstract] OR "older adults"[Title/Abstract] OR "diabetes"[Title/Abstract] OR "hypertension"[Title/Abstract] OR "obesity"[Title/Abstract] OR "metabolic syndrome"[Title/Abstract])';
+      const term = `${cv} AND (${ex} OR ${pop})`;
+
+      const esearchUrl = `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=15&sort=pub+date&reldate=${days}&datetype=pdat&term=${encodeURIComponent(term)}`;
+      const sRes = await fetch(esearchUrl);
+      if (!sRes.ok) throw new Error(`PubMed 검색 오류 (HTTP ${sRes.status})`);
+      const ids = (await sRes.json())?.esearchresult?.idlist || [];
+      if (!ids.length) return [];
+
+      const efetchUrl = `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=${ids.join(',')}`;
+      const fRes = await fetch(efetchUrl);
+      if (!fRes.ok) throw new Error(`PubMed 상세 오류 (HTTP ${fRes.status})`);
+      const xmlDoc = new DOMParser().parseFromString(await fRes.text(), 'text/xml');
+      const monthMap = { Jan:'01', Feb:'02', Mar:'03', Apr:'04', May:'05', Jun:'06', Jul:'07', Aug:'08', Sep:'09', Oct:'10', Nov:'11', Dec:'12' };
+
+      return Array.from(xmlDoc.querySelectorAll('PubmedArticle')).map(art => {
+        const pmid = art.querySelector('MedlineCitation > PMID')?.textContent?.trim() || Math.random().toString(36).slice(2);
+        const title = art.querySelector('ArticleTitle')?.textContent?.trim() || 'Untitled';
+        const journal = art.querySelector('Journal > Title')?.textContent?.trim() || 'PubMed';
+        const abstract = Array.from(art.querySelectorAll('Abstract > AbstractText')).map(n => n.textContent.trim()).join(' ').trim();
+        const authors = Array.from(art.querySelectorAll('AuthorList > Author')).slice(0, 3)
+          .map(a => `${a.querySelector('LastName')?.textContent || ''} ${a.querySelector('Initials')?.textContent || ''}`.trim())
+          .filter(Boolean).join(', ') || '저자 정보 없음';
+
+        const y = art.querySelector('PubDate > Year')?.textContent || new Date().getFullYear();
+        const mRaw = art.querySelector('PubDate > Month')?.textContent || '01';
+        const dRaw = art.querySelector('PubDate > Day')?.textContent || '01';
+        const m = monthMap[mRaw] || String(mRaw).padStart(2, '0');
+        const d = String(dRaw).padStart(2, '0');
+
+        const doiNode = Array.from(art.querySelectorAll('ArticleId')).find(n => n.getAttribute('IdType') === 'doi');
+        const doi = doiNode ? doiNode.textContent.trim() : '';
+
+        return normalizePaper({
+          id: `pmid_${pmid}`,
+          source: 'PubMed',
+          title,
+          authors,
+          journal,
+          published_date: `${y}-${m}-${d}`,
+          doi,
+          url: doi ? `https://doi.org/${doi}` : `https://pubmed.ncbi.nlm.nih.gov/${pmid}/`,
+          abstract
+        });
+      });
+    }
+
+    function reconstructOpenAlexAbstract(inv) {
+      if (!inv || typeof inv !== 'object') return '';
+      const words = [];
+      for (const [w, positions] of Object.entries(inv)) {
+        for (const p of positions) words[p] = w;
+      }
+      return words.filter(Boolean).join(' ').trim();
+    }
+
+    async function fetchFromOpenAlex(days) {
+      const from = new Date();
+      from.setDate(from.getDate() - Number(days));
+      const isoDate = from.toISOString().split('T')[0];
+
+      const query = '("endothelial function" OR "arterial stiffness" OR "cardiac function") AND (exercise OR "physical activity" OR HIIT OR aging OR diabetes OR hypertension OR obesity)';
+      const url = `https://api.openalex.org/works?filter=from_publication_date:${isoDate},type:article&search=${encodeURIComponent(query)}&sort=publication_date:desc&per-page=15`;
+      const res = await fetch(url);
+      if (!res.ok) throw new Error(`OpenAlex 오류 (HTTP ${res.status})`);
+      const data = await res.json();
+
+      return (data?.results || []).map(w => {
+        const doi = (w.doi || '').replace(/^https?:\/\/doi\.org\//i, '').trim();
+        const authors = (w.authorships || []).slice(0, 3).map(a => a.author?.display_name).filter(Boolean).join(', ') || '저자 정보 없음';
+        return normalizePaper({
+          id: `oa_${(w.id || '').split('/').pop()}`,
+          source: 'OpenAlex',
+          title: w.title || 'Untitled',
+          authors,
+          journal: w.primary_location?.source?.display_name || 'OpenAlex',
+          published_date: w.publication_date || isoDate,
+          doi,
+          url: doi ? `https://doi.org/${doi}` : (w.id || 'https://openalex.org/'),
+          abstract: reconstructOpenAlexAbstract(w.abstract_inverted_index)
+        });
+      });
+    }
+
+    async function fetchLivePapers() {
+      if (state.isFetching) return;
+      state.isFetching = true;
+      hideErrorBanner();
+      el.infoBanner.classList.add('hidden');
+
+      const days = el.timeframeSelect.value;
+      el.fetchSpinner.classList.remove('hidden');
+      el.fetchIcon.classList.add('hidden');
+      el.btnFetchLive.disabled = true;
+      el.loadingSkeleton.classList.remove('hidden');
+      el.tableViewContainer.classList.add('hidden');
+      el.cardViewContainer.classList.add('hidden');
+      el.emptyState.classList.add('hidden');
+
+      try {
+        const [pm, oa] = await Promise.allSettled([fetchFromPubMed(days), fetchFromOpenAlex(days)]);
+        const combined = [
+          ...(pm.status === 'fulfilled' ? pm.value : []),
+          ...(oa.status === 'fulfilled' ? oa.value : [])
+        ];
+
+        const seenDoi = new Set();
+        const seenTitle = new Set();
+        const unique = [];
+        for (const p of combined) {
+          const dk = p.doi.toLowerCase();
+          const tk = p.title.toLowerCase().replace(/[^a-z0-9]/g, '');
+          if ((dk && seenDoi.has(dk)) || seenTitle.has(tk)) continue;
+          if (dk) seenDoi.add(dk);
+          seenTitle.add(tk);
+          unique.push(p);
+        }
+
+        if (unique.length > 0) {
+          state.papers = unique;
+          state.dataMode = 'live';
+          el.autoUpdatePill.classList.add('hidden');
+          el.statusSource.textContent = `실시간 수집 완료 (최근 ${days}일 · PubMed & OpenAlex)`;
+          showToast(`최신 논문 ${unique.length}편을 실시간 수집했습니다.`, 'success');
+        } else {
+          state.papers = [];
+          el.statusSource.textContent = `최근 ${days}일간 일치하는 새 논문 없음`;
+          showToast(`최근 ${days}일간 조건에 맞는 논문이 없습니다. 기간을 30일로 늘려보세요.`, 'info');
+        }
+      } catch (err) {
+        showErrorBanner('실시간 논문 수집 실패', err.message || '네트워크 오류가 발생했습니다.');
+      } finally {
+        state.isFetching = false;
+        el.fetchSpinner.classList.add('hidden');
+        el.fetchIcon.classList.remove('hidden');
+        el.btnFetchLive.disabled = false;
+        el.loadingSkeleton.classList.add('hidden');
+        render();
+      }
+    }
+
+    // =========================================================================
+    // 8. On-Demand Gemini AI Summarization (for live-fetched or re-summarizing)
+    // =========================================================================
+    function getActiveApiKey() {
+      return (localStorage.getItem(STORAGE_KEYS.API_KEY) || '').trim();
+    }
+
+    async function callGeminiWithBackoff(payload, maxRetries = 3) {
+      const apiKey = getActiveApiKey();
+      const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
+
+      for (let attempt = 0; attempt <= maxRetries; attempt++) {
+        try {
+          const res = await fetch(apiUrl, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+          });
+          if (!res.ok) {
+            const errJson = await res.json().catch(() => ({}));
+            const errMsg = errJson?.error?.message || res.statusText || '요청 실패';
+            if ((res.status === 429 || res.status >= 500) && attempt < maxRetries) {
+              throw { retryable: true, message: `HTTP ${res.status}: ${errMsg}` };
+            }
+            throw { retryable: false, message: `HTTP ${res.status} — ${errMsg}` };
+          }
+          return await res.json();
+        } catch (err) {
+          if (err.retryable && attempt < maxRetries) {
+            await new Promise(r => setTimeout(r, Math.pow(2, attempt) * 1000));
+            continue;
+          }
+          throw err;
+        }
+      }
+    }
+
+    async function summarizePaper(paperId, silent = false) {
+      const paper = state.papers.find(p => p.id === paperId);
+      if (!paper || state.summarizingIds.has(paperId)) return false;
+
+      state.summarizingIds.add(paperId);
+      render();
+      if (state.selectedPaperId === paperId) openDetailModal(paperId);
+
+      const hasAbstract = Boolean(paper.abstract && paper.abstract.trim().length > 20);
+      const userPrompt = hasAbstract
+        ? `다음 심혈관·운동생리학 논문을 분석하여 한국어 학술 요약본을 JSON으로 작성해 주세요.\n필수 항목: korean_title(한글 제목), one_line_summary(핵심 1줄 요약), objective(연구목적), methodology(연구방법론), key_results(핵심 연구결과 - 수치·통계 포함), conclusion(결론 및 임상·학술적 의의).\n\n제목: ${paper.title}\n저널: ${paper.journal}\n초록: ${paper.abstract}`
+        : `다음 논문은 초록이 제공되지 않았습니다. 제목과 저널을 기반으로 연구 주제를 한국어 JSON(korean_title, one_line_summary, objective, methodology, key_results, conclusion)으로 간결히 분석해 주세요.\n\n제목: ${paper.title}\n저널: ${paper.journal}`;
+
+      const payload = {
+        contents: [{ parts: [{ text: userPrompt }] }],
+        systemInstruction: {
+          parts: [{ text: "당신은 심혈관 생리학 및 운동과학 전문 연구자입니다. 반드시 정확한 한국어 학술 용어를 사용하여 연구목적, 연구방법론, 핵심 연구결과, 결론이 명확히 구분된 JSON으로만 응답하세요." }]
+        },
+        generationConfig: {
+          responseMimeType: "application/json",
+          responseSchema: {
+            type: "OBJECT",
+            properties: {
+              korean_title: { type: "STRING" },
+              one_line_summary: { type: "STRING" },
+              objective: { type: "STRING" },
+              methodology: { type: "STRING" },
+              key_results: { type: "STRING" },
+              conclusion: { type: "STRING" }
+            },
+            required: ["korean_title", "one_line_summary", "objective", "methodology", "key_results", "conclusion"]
+          }
+        }
+      };
+
+      try {
+        const data = await callGeminiWithBackoff(payload);
+        const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || '';
+        const cleaned = rawText.replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/i, '').trim();
+        let parsed;
+        try {
+          parsed = JSON.parse(cleaned);
+        } catch {
+          parsed = {
+            korean_title: paper.title,
+            one_line_summary: cleaned.slice(0, 140),
+            objective: '',
+            methodology: cleaned,
+            key_results: '',
+            conclusion: ''
+          };
+        }
+        state.localSummaries[paperId] = parsed;
+        saveState();
+        if (!silent) showToast('AI 한국어 요약이 완료되었습니다.', 'success');
+        return true;
+      } catch (err) {
+        showErrorBanner(
+          'AI 한국어 요약 생성 실패',
+          `${err?.message || 'API 인증 또는 네트워크 오류'}. 실시간 수집 논문을 요약하려면 ⚙️ 설정에서 본인의 Gemini API 키를 입력해 주세요.`
+        );
+        return false;
+      } finally {
+        state.summarizingIds.delete(paperId);
+        render();
+        if (state.selectedPaperId === paperId) openDetailModal(paperId);
+      }
+    }
+
+    async function handleBatchSummarize() {
+      if (state.isBatchSummarizing) return;
+      const targets = getFilteredAndSortedPapers().filter(p => !getSummaryForPaper(p)).slice(0, 5);
+      if (targets.length === 0) {
+        showToast('현재 목록의 모든 논문이 이미 요약되어 있습니다.', 'info');
+        return;
+      }
+
+      state.isBatchSummarizing = true;
+      el.btnBatchAi.disabled = true;
+      let okCount = 0;
+
+      for (let i = 0; i < targets.length; i++) {
+        el.batchAiText.textContent = `⏳ 일괄 요약 중 (${i + 1}/${targets.length})...`;
+        const ok = await summarizePaper(targets[i].id, true);
+        if (ok) okCount++;
+        else break;
+      }
+
+      state.isBatchSummarizing = false;
+      el.btnBatchAi.disabled = false;
+      el.batchAiText.textContent = '✨ 미요약 상위 5편 AI 요약';
+      if (okCount > 0) showToast(`총 ${okCount}편의 논문을 AI로 요약했습니다.`, 'success');
+    }
+
+    // =========================================================================
+    // 9. CSV Export (UTF-8 BOM for Excel)
+    // =========================================================================
+    function exportToCsv() {
+      const headers = ['발행일', '출처', '저널', '저자', '한글 제목', '영문 제목', 'AI 1줄 핵심 요약', '연구목적', '연구방법론', '핵심 연구결과', '결론', '키워드', '원문 링크'];
+      const esc = v => `"${String(v || '').replace(/"/g, '""')}"`;
+      const lines = [headers.map(esc).join(',')];
+
+      for (const p of rows) {
+        const s = getSummaryForPaper(p) || {};
+        lines.push([
+          p.published_date, p.source, p.journal, p.authors,
+          s.korean_title || '', p.title, s.one_line_summary || '',
+          s.objective || '',
+          s.methodology || s.methods || '',
+          s.key_results || s.key_findings || '',
+          s.conclusion || s.clinical_implication || '',
+          getMatchedKeywords(p).join('; '), p.url
+        ].map(esc).join(','));
+      }
+
+      const blob = new Blob(['\uFEFF' + lines.join('\n')], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `CV_Exercise_Digest_${new Date().toISOString().slice(0, 10)}.csv`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast(`논문 ${rows.length}편을 CSV로 저장했습니다.`, 'success');
+    }
+
+    // =========================================================================
+    // 10. Filtering, Sorting & Rendering
+    // =========================================================================
+    function getFilteredAndSortedPapers() {
+      const chip = KEYWORD_DEFINITIONS.find(c => c.id === state.activeChip);
+      const q = state.searchQuery.trim().toLowerCase();
+
+      const filtered = state.papers.filter(p => {
+        if (state.activeTab === 'unread' && state.readIds.has(p.id)) return false;
+        if (state.activeTab === 'bookmarks' && !state.bookmarks.has(p.id)) return false;
+
+        const baseText = `${p.title} ${p.abstract} ${p.journal} ${p.authors} ${(p.keywords || []).join(' ')}`.toLowerCase();
+        if (chip && chip.terms.length > 0 && !chip.terms.some(t => baseText.includes(t))) return false;
+
+        if (q) {
+          const sum = getSummaryForPaper(p);
+          const sumText = sum ? JSON.stringify(sum).toLowerCase() : '';
+          if (!baseText.includes(q) && !sumText.includes(q)) return false;
+        }
+        return true;
+      });
+
+      const dir = state.sortDir === 'asc' ? 1 : -1;
+      return filtered.sort((a, b) => {
+        const va = String(a[state.sortCol] || '').toLowerCase();
+        const vb = String(b[state.sortCol] || '').toLowerCase();
+        return va.localeCompare(vb) * dir;
+      });
+    }
+
+    function renderChipsAndControls() {
+      // Chips
+      el.chipContainer.innerHTML = KEYWORD_DEFINITIONS.map(c => {
+        const active = state.activeChip === c.id;
+        const cls = active
+          ? 'bg-brand-indigo text-white shadow-sm'
+          : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700';
+        return `<button data-chip="${c.id}" class="chip-btn shrink-0 px-3 py-1 rounded-full text-xs font-medium transition-all cursor-pointer ${cls}">${escapeHtml(c.label)}</button>`;
+      }).join('');
+
+      // View toggle
+      const isTable = state.viewMode === 'table';
+      el.btnViewTable.className = `px-2.5 py-1.5 rounded-lg text-xs font-semibold transition-all flex items-center gap-1.5 cursor-pointer ${isTable ? 'bg-white dark:bg-slate-900 text-slate-900 dark:text-white shadow-sm' : 'text-slate-500 dark:text-slate-400'}`;
+      el.btnViewCard.className = `px-2.5 py-1.5 rounded-lg text-xs font-semibold transition-all flex items-center gap-1.5 cursor-pointer ${!isTable ? 'bg-white dark:bg-slate-900 text-slate-900 dark:text-white shadow-sm' : 'text-slate-500 dark:text-slate-400'}`;
+
+      // Tabs & Counts
+      const total = state.papers.length;
+      const unread = state.papers.filter(p => !state.readIds.has(p.id)).length;
+      const bm = state.papers.filter(p => state.bookmarks.has(p.id)).length;
+      document.getElementById('tab-count-all').textContent = total;
+      document.getElementById('tab-count-unread').textContent = unread;
+      document.getElementById('tab-count-bookmarks').textContent = bm;
+
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        const active = btn.dataset.tab === state.activeTab;
+        btn.className = `tab-btn px-3 py-1 rounded-lg text-xs font-semibold transition-all cursor-pointer ${active ? 'bg-white dark:bg-slate-900 text-indigo-600 dark:text-indigo-400 shadow-sm' : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'}`;
+      });
+      document.querySelectorAll('.mobile-tab-btn').forEach(btn => {
+        const active = btn.dataset.tab === state.activeTab;
+        btn.className = `mobile-tab-btn flex flex-col items-center gap-0.5 px-4 py-1 rounded-xl text-[11px] font-semibold cursor-pointer ${active ? 'text-indigo-600 dark:text-indigo-400 bg-indigo-50/80 dark:bg-indigo-950/50' : 'text-slate-500 dark:text-slate-400'}`;
+      });
+
+      // Sort indicators
+      document.querySelectorAll('.sort-indicator').forEach(s => {
+        s.textContent = s.dataset.col === state.sortCol ? (state.sortDir === 'desc' ? '↓' : '↑') : '';
+      });
+    }
+
+    function renderSourceBadge(source) {
+      const isPm = String(source).toLowerCase() === 'pubmed';
+      const cls = isPm
+        ? 'bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border-emerald-200/70 dark:border-emerald-800/50'
+        : 'bg-indigo-50 dark:bg-indigo-950/40 text-indigo-700 dark:text-indigo-300 border-indigo-200/70 dark:border-indigo-800/50';
+      return `<span class="inline-block px-1.5 py-0.5 rounded text-[10px] font-semibold border ${cls}">${escapeHtml(source)}</span>`;
+    }
+
+    function render() {
+      renderChipsAndControls();
+      const items = getFilteredAndSortedPapers();
+      el.statusCount.textContent = `표시 ${items.length}편 (전체 ${state.papers.length}편)`;
+
+      if (items.length === 0) {
+        el.tableViewContainer.classList.add('hidden');
+        el.cardViewContainer.classList.add('hidden');
+        el.emptyState.classList.remove('hidden');
+        return;
+      }
+
+      el.emptyState.classList.add('hidden');
+      if (state.viewMode === 'table') {
+        el.tableViewContainer.classList.remove('hidden');
+        el.cardViewContainer.classList.add('hidden');
+        renderTableRows(items);
+      } else {
+        el.tableViewContainer.classList.add('hidden');
+        el.cardViewContainer.classList.remove('hidden');
+        renderCards(items);
+      }
+    }
+
+    function renderTableRows(items) {
+      el.papersTableBody.innerHTML = items.map(p => {
+        const isBm = state.bookmarks.has(p.id);
+        const isRead = state.readIds.has(p.id);
+        const sum = getSummaryForPaper(p);
+        const isSum = state.summarizingIds.has(p.id);
+        const kws = getMatchedKeywords(p).slice(0, 3);
+
+        return `
+          <tr data-row-id="${escapeHtml(p.id)}" class="group hover:bg-slate-50/90 dark:hover:bg-slate-800/40 transition-colors cursor-pointer ${isRead ? 'opacity-60' : ''}">
+            <!-- 1. 북마크/읽음 -->
+            <td class="py-3.5 px-3 align-top text-center" data-no-modal="true">
+              <div class="inline-flex items-center gap-1.5">
+                <button data-action="bookmark" data-id="${escapeHtml(p.id)}" title="북마크" class="p-1 rounded-lg hover:bg-slate-200/70 dark:hover:bg-slate-700 cursor-pointer ${isBm ? 'text-amber-500' : 'text-slate-300 dark:text-slate-600'}">
+                  <svg class="w-4 h-4" fill="${isBm ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/></svg>
+                </button>
+                <input type="checkbox" data-action="read" data-id="${escapeHtml(p.id)}" ${isRead ? 'checked' : ''} title="읽음 표시" class="w-3.5 h-3.5 rounded accent-indigo-600 cursor-pointer" />
+              </div>
+            </td>
+
+            <!-- 2. 발행일 & 출처 -->
+            <td class="py-3.5 px-3 align-top whitespace-nowrap space-y-1">
+              <div class="tabular-nums text-xs font-medium text-slate-600 dark:text-slate-300">${escapeHtml(p.published_date)}</div>
+              <div>${renderSourceBadge(p.source)}</div>
+            </td>
+
+            <!-- 3. 저널 & 저자 -->
+            <td class="py-3.5 px-3 align-top">
+              <div class="font-semibold text-xs text-slate-800 dark:text-slate-200 line-clamp-2 leading-snug">${escapeHtml(p.journal)}</div>
+              <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-1 line-clamp-1">${escapeHtml(p.authors)}</div>
+            </td>
+
+            <!-- 4. 논문 제목 (한글 + 영문 + 키워드) -->
+            <td class="py-3.5 px-3 align-top space-y-1.5">
+              ${sum?.korean_title ? `<div class="font-bold text-slate-900 dark:text-white leading-snug group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors">${escapeHtml(sum.korean_title)}</div>` : ''}
+              <div class="${sum?.korean_title ? 'text-xs text-slate-500 dark:text-slate-400' : 'font-semibold text-slate-900 dark:text-slate-100 group-hover:text-indigo-600 dark:group-hover:text-indigo-400'} leading-snug">
+                ${escapeHtml(p.title)}
+              </div>
+              <div class="flex flex-wrap gap-1 pt-0.5">
+                ${kws.map(k => `<span class="px-1.5 py-0.5 rounded text-[10px] font-medium bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">${escapeHtml(k)}</span>`).join('')}
+              </div>
+            </td>
+
+            <!-- 5. AI 1줄 핵심 결론 -->
+            <td class="py-3.5 px-3 align-top" ${sum ? '' : 'data-no-modal="true"'}>
+              ${sum?.one_line_summary ? `
+                <div class="p-2.5 rounded-xl bg-indigo-50/60 dark:bg-indigo-950/30 border border-indigo-100 dark:border-indigo-900/50 text-xs text-slate-700 dark:text-slate-200 leading-relaxed">
+                  ${escapeHtml(sum.one_line_summary)}
+                </div>
+              ` : `
+                <button data-action="summarize" data-id="${escapeHtml(p.id)}" ${isSum ? 'disabled' : ''} class="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/50 text-indigo-700 dark:text-indigo-300 hover:bg-indigo-100 dark:hover:bg-indigo-900/50 transition-colors cursor-pointer">
+                  ${isSum ? '⏳ 요약 중...' : '✨ AI 요약'}
+                </button>
+              `}
+            </td>
+
+            <!-- 6. 원문 링크 -->
+            <td class="py-3.5 px-3 align-top text-right whitespace-nowrap" data-no-modal="true">
+              <a href="${escapeHtml(p.url)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+                <span>원문 ↗</span>
+              </a>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function renderCards(items) {
+      el.cardViewContainer.innerHTML = items.map(p => {
+        const isBm = state.bookmarks.has(p.id);
+        const isRead = state.readIds.has(p.id);
+        const sum = getSummaryForPaper(p);
+        const isSum = state.summarizingIds.has(p.id);
+        const kws = getMatchedKeywords(p).slice(0, 4);
+
+        return `
+          <article data-row-id="${escapeHtml(p.id)}" class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm hover:shadow-md transition-all flex flex-col justify-between gap-3 cursor-pointer ${isRead ? 'opacity-65' : ''}">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex items-center gap-1.5">
+                  ${renderSourceBadge(p.source)}
+                  <span class="text-[11px] text-slate-400 tabular-nums">${escapeHtml(p.published_date)}</span>
+                </div>
+                <div class="flex items-center gap-1.5" data-no-modal="true">
+                  <input type="checkbox" data-action="read" data-id="${escapeHtml(p.id)}" ${isRead ? 'checked' : ''} title="읽음" class="w-3.5 h-3.5 accent-indigo-600 cursor-pointer" />
+                  <button data-action="bookmark" data-id="${escapeHtml(p.id)}" class="p-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer ${isBm ? 'text-amber-500' : 'text-slate-300 dark:text-slate-600'}">★</button>
+                </div>
+              </div>
+
+              <div class="text-xs font-semibold text-indigo-600 dark:text-indigo-400">${escapeHtml(p.journal)}</div>
+              ${sum?.korean_title ? `<h3 class="text-sm font-bold leading-snug text-slate-900 dark:text-white">${escapeHtml(sum.korean_title)}</h3>` : ''}
+              <p class="${sum?.korean_title ? 'text-xs text-slate-500 dark:text-slate-400' : 'text-sm font-bold text-slate-900 dark:text-white'} leading-snug">${escapeHtml(p.title)}</p>
+              <p class="text-[11px] text-slate-400 truncate">${escapeHtml(p.authors)}</p>
+
+              ${sum?.one_line_summary ? `
+                <div class="p-3 rounded-xl bg-indigo-50/70 dark:bg-indigo-950/30 border border-indigo-100 dark:border-indigo-900/50 text-xs text-slate-700 dark:text-slate-200 leading-relaxed">
+                  ${escapeHtml(sum.one_line_summary)}
+                </div>
+              ` : `<p class="text-xs text-slate-600 dark:text-slate-400 line-clamp-3 leading-relaxed">${escapeHtml(p.abstract || '초록 정보가 제공되지 않았습니다.')}</p>`}
+
+              <div class="flex flex-wrap gap-1 pt-0.5">
+                ${kws.map(k => `<span class="px-2 py-0.5 rounded-md text-[10px] font-medium bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">${escapeHtml(k)}</span>`).join('')}
+              </div>
+            </div>
+
+            <div class="pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-2" data-no-modal="true">
+              ${sum ? `<span class="text-[11px] font-medium text-indigo-600 dark:text-indigo-400">상세 요약 보기 →</span>` : `
+                <button data-action="summarize" data-id="${escapeHtml(p.id)}" ${isSum ? 'disabled' : ''} class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/50 text-indigo-700 dark:text-indigo-300 hover:bg-indigo-100 cursor-pointer">
+                  ${isSum ? '⏳ 요약 중...' : '✨ AI 요약'}
+                </button>
+              `}
+              <a href="${escapeHtml(p.url)}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700">원문 ↗</a>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // =========================================================================
+    // 11. Detail Modal & Settings Modal
+    // =========================================================================
+    function openDetailModal(paperId) {
+      const p = state.papers.find(x => x.id === paperId);
+      if (!p) return;
+      state.selectedPaperId = paperId;
+
+      const sum = getSummaryForPaper(p);
+      const isSum = state.summarizingIds.has(paperId);
+      const isBm = state.bookmarks.has(paperId);
+      const isRead = state.readIds.has(paperId);
+
+      el.detailBadges.innerHTML = `
+        ${renderSourceBadge(p.source)}
+        <span class="text-xs font-semibold text-slate-700 dark:text-slate-200 ml-1">${escapeHtml(p.journal)}</span>
+        <span class="text-xs text-slate-400">· ${escapeHtml(p.published_date)}</span>
+      `;
+
+      el.detailBody.innerHTML = `
+        <div class="space-y-1.5">
+          ${sum?.korean_title ? `<h2 class="text-base sm:text-lg font-bold leading-snug text-slate-900 dark:text-white">${escapeHtml(sum.korean_title)}</h2>` : ''}
+          <p class="${sum?.korean_title ? 'text-xs sm:text-sm text-slate-500 dark:text-slate-400' : 'text-base sm:text-lg font-bold text-slate-900 dark:text-white'} leading-snug">${escapeHtml(p.title)}</p>
+          <p class="text-xs text-slate-500 dark:text-slate-400">${escapeHtml(p.authors)}</p>
+        </div>
+
+        ${sum ? `
+          <div class="p-4 rounded-2xl bg-indigo-50/70 dark:bg-indigo-950/30 border border-indigo-200/70 dark:border-indigo-800/50 space-y-3">
+            <span class="text-xs font-bold text-indigo-700 dark:text-indigo-300">✨ AI 한국어 학술 요약</span>
+            <div class="p-3 rounded-xl bg-white/90 dark:bg-slate-900/80 border border-indigo-100 dark:border-indigo-900/40 text-xs sm:text-sm font-medium text-slate-800 dark:text-slate-100">
+              <strong class="text-indigo-600 dark:text-indigo-400">한 줄 요약:</strong> ${escapeHtml(sum.one_line_summary || '-')}
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs leading-relaxed text-slate-700 dark:text-slate-300">
+              <div class="p-3 rounded-xl bg-white/75 dark:bg-slate-900/60 border border-indigo-100/60 dark:border-indigo-900/30">
+                <strong class="block text-slate-900 dark:text-white mb-1">🎯 연구목적</strong>
+                ${escapeHtml(sum.objective || '초록에 명시된 연구목적 정보가 없습니다.')}
+              </div>
+              <div class="p-3 rounded-xl bg-white/75 dark:bg-slate-900/60 border border-indigo-100/60 dark:border-indigo-900/30">
+                <strong class="block text-slate-900 dark:text-white mb-1">🔬 연구방법론</strong>
+                ${escapeHtml(sum.methodology || sum.methods || '-')}
+              </div>
+              <div class="p-3 rounded-xl bg-white/75 dark:bg-slate-900/60 border border-indigo-100/60 dark:border-indigo-900/30">
+                <strong class="block text-slate-900 dark:text-white mb-1">📊 핵심 연구결과</strong>
+                ${escapeHtml(sum.key_results || sum.key_findings || '-')}
+              </div>
+              <div class="p-3 rounded-xl bg-white/75 dark:bg-slate-900/60 border border-indigo-100/60 dark:border-indigo-900/30">
+                <strong class="block text-slate-900 dark:text-white mb-1">💡 결론</strong>
+                ${escapeHtml(sum.conclusion || sum.clinical_implication || '-')}
+              </div>
+            </div>
+          </div>
+        ` : ''}
+
+        <div class="space-y-1.5">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Abstract (원문 초록)</h3>
+          <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed whitespace-pre-line">
+            ${escapeHtml(p.abstract || '이 논문은 초록이 제공되지 않았습니다.')}
+          </p>
+        </div>
+      `;
+
+      el.detailFooter.innerHTML = `
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="modal-btn-bm" class="px-3 py-1.5 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 cursor-pointer ${isBm ? 'text-amber-500' : 'text-slate-600 dark:text-slate-300'}">${isBm ? '★ 북마크됨' : '☆ 북마크'}</button>
+          <button id="modal-btn-read" class="px-3 py-1.5 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 cursor-pointer ${isRead ? 'text-emerald-600' : 'text-slate-600 dark:text-slate-300'}">${isRead ? '✓ 읽음 완료' : '○ 읽음 표시'}</button>
+          <button id="modal-btn-summarize" ${isSum ? 'disabled' : ''} class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 hover:bg-indigo-100 cursor-pointer">
+            ${isSum ? '⏳ 요약 중...' : (sum ? '✨ AI 다시 요약' : '✨ AI 요약 생성')}
+          </button>
+        </div>
+        <a href="${escapeHtml(p.url)}" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl text-xs font-semibold bg-brand-indigo hover:bg-brand-indigoHover text-white transition-colors">
+          원문 보기 (DOI / PubMed) ↗
+        </a>
+      `;
+
+      document.getElementById('modal-btn-bm').onclick = () => {
+        if (state.bookmarks.has(paperId)) state.bookmarks.delete(paperId);
+        else state.bookmarks.add(paperId);
+        saveState(); render(); openDetailModal(paperId);
+      };
+      document.getElementById('modal-btn-read').onclick = () => {
+        if (state.readIds.has(paperId)) state.readIds.delete(paperId);
+        else state.readIds.add(paperId);
+        saveState(); render(); openDetailModal(paperId);
+      };
+      document.getElementById('modal-btn-summarize').onclick = () => summarizePaper(paperId);
+      el.detailModal.classList.remove('hidden');
+    }
+
+    function closeDetailModal() {
+      state.selectedPaperId = null;
+      el.detailModal.classList.add('hidden');
+    }
+
+    function openSettingsModal() {
+      el.inputApiKey.value = getActiveApiKey();
+      el.settingsModal.classList.remove('hidden');
+    }
+
+    function closeSettingsModal() {
+      el.settingsModal.classList.add('hidden');
+    }
+
+    // =========================================================================
+    // 12. Event Listeners
+    // =========================================================================
+    el.btnViewTable.addEventListener('click', () => { state.viewMode = 'table'; saveState(); render(); });
+    el.btnViewCard.addEventListener('click', () => { state.viewMode = 'card'; saveState(); render(); });
+    el.btnFetchLive.addEventListener('click', fetchLivePapers);
+    el.btnBatchAi.addEventListener('click', handleBatchSummarize);
+    el.btnExportCsv.addEventListener('click', exportToCsv);
+    el.searchInput.addEventListener('input', e => { state.searchQuery = e.target.value; render(); });
+    document.getElementById('btn-theme-toggle').addEventListener('click', toggleTheme);
+
+    // Info & Error Banner actions
+    document.getElementById('btn-info-fetch-live').addEventListener('click', fetchLivePapers);
+    document.getElementById('btn-info-load-local').addEventListener('click', () => el.localJsonInput.click());
+    document.getElementById('btn-close-info').addEventListener('click', () => el.infoBanner.classList.add('hidden'));
+    document.getElementById('btn-close-error').addEventListener('click', hideErrorBanner);
+    document.getElementById('btn-error-open-settings').addEventListener('click', openSettingsModal);
+
+    // Status bar quick actions
+    document.getElementById('btn-reload-json').addEventListener('click', () => loadAutoPapersJson(true));
+    document.getElementById('btn-load-demo').addEventListener('click', () => {
+      state.papers = DEMO_PAPERS.map(normalizePaper);
+      state.dataMode = 'demo';
+      el.autoUpdatePill.classList.add('hidden');
+      el.statusSource.textContent = '내장 예시 논문 표시 중';
+      render();
+      showToast('내장 예시 논문 3편을 불러왔습니다.', 'info');
+    });
+
+    // Local JSON input
+    el.localJsonInput.addEventListener('change', e => {
+      handleLocalJsonFile(e.target.files?.[0]);
+      e.target.value = '';
+    });
+
+    // Tabs (Desktop + Mobile)
+    document.querySelectorAll('.tab-btn, .mobile-tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.activeTab = btn.dataset.tab;
+        render();
+      });
+    });
+
+    // Settings Modal
+    document.getElementById('btn-open-settings').addEventListener('click', openSettingsModal);
+    document.getElementById('btn-close-settings').addEventListener('click', closeSettingsModal);
+    el.settingsModal.addEventListener('click', e => { if (e.target === el.settingsModal) closeSettingsModal(); });
+    document.getElementById('btn-settings-reload-json').addEventListener('click', () => { closeSettingsModal(); loadAutoPapersJson(true); });
+    document.getElementById('btn-settings-import-json').addEventListener('click', () => el.localJsonInput.click());
+    document.getElementById('btn-save-api-key').addEventListener('click', () => {
+      const val = el.inputApiKey.value.trim();
+      if (val) localStorage.setItem(STORAGE_KEYS.API_KEY, val);
+      else localStorage.removeItem(STORAGE_KEYS.API_KEY);
+      hideErrorBanner();
+      closeSettingsModal();
+      showToast(val ? 'Gemini API 키가 저장되었습니다.' : '사용자 API 키를 삭제했습니다.', 'success');
+    });
+    document.getElementById('btn-clear-cache').addEventListener('click', () => {
+      state.bookmarks.clear();
+      state.readIds.clear();
+      state.localSummaries = {};
+      localStorage.removeItem(STORAGE_KEYS.BOOKMARKS);
+      localStorage.removeItem(STORAGE_KEYS.READ);
+      localStorage.removeItem(STORAGE_KEYS.SUMMARIES);
+      render();
+      closeSettingsModal();
+      showToast('로컬 캐시가 초기화되었습니다.', 'info');
+    });
+
+    // Detail Modal
+    document.getElementById('btn-close-detail').addEventListener('click', closeDetailModal);
+    el.detailModal.addEventListener('click', e => { if (e.target === el.detailModal) closeDetailModal(); });
+
+    // Keyword Chips
+    el.chipContainer.addEventListener('click', e => {
+      const btn = e.target.closest('.chip-btn');
+      if (!btn) return;
+      state.activeChip = btn.dataset.chip;
+      render();
+    });
+
+    // Table Sorting
+    document.querySelectorAll('.sort-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const col = btn.dataset.sort;
+        if (state.sortCol === col) state.sortDir = state.sortDir === 'desc' ? 'asc' : 'desc';
+        else { state.sortCol = col; state.sortDir = col === 'published_date' ? 'desc' : 'asc'; }
+        render();
+      });
+    });
+
+    // Delegated Table & Card Actions
+    function handlePaperContainerClick(e) {
+      const actionEl = e.target.closest('[data-action]');
+      if (actionEl) {
+        e.stopPropagation();
+        const { action, id } = actionEl.dataset;
+        if (action === 'bookmark') {
+          if (state.bookmarks.has(id)) state.bookmarks.delete(id);
+          else state.bookmarks.add(id);
+          saveState(); render();
+        } else if (action === 'read') {
+          if (state.readIds.has(id)) state.readIds.delete(id);
+          else state.readIds.add(id);
+          saveState(); render();
+        } else if (action === 'summarize') {
+          summarizePaper(id);
+        }
+        return;
+      }
+
+      if (e.target.closest('[data-no-modal="true"]') || e.target.closest('a')) return;
+      const row = e.target.closest('[data-row-id]');
+      if (row) openDetailModal(row.dataset.rowId);
+    }
+
+    el.papersTableBody.addEventListener('click', handlePaperContainerClick);
+    el.cardViewContainer.addEventListener('click', handlePaperContainerClick);
+
+    // =========================================================================
+    // 13. Startup: Auto-load './papers.json'
+    // =========================================================================
+    initTheme();
+    loadAutoPapersJson(false);
+  </script>
+</body>
+</html>
