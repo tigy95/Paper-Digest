@@ -181,7 +181,7 @@ def fetch_openalex(days: int = DAYS_BACK) -> list[dict]:
 
 def summarize_with_gemini(paper: dict) -> dict:
     """Gemini 2.5 Flash API를 사용해 논문을 4단계 학술 구조(연구목적·방법론·핵심결과·결론)로 요약"""
-    endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={GEMINI_API_KEY}"
+    endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key={GEMINI_API_KEY}"
 
     content_text = (
         f"Title: {paper['title']}\nJournal: {paper['journal']}\nAbstract: {paper['abstract']}"
