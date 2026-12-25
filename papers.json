@@ -1,444 +1,8 @@
 {
-  "updated_at": "2026-12-25 17:07 KST",
+  "updated_at": "2026-12-25 17:31 KST",
   "period_days": 7,
-  "total_count": 30,
+  "total_count": 14,
   "papers": [
-    {
-      "id": "W7252413018",
-      "source": "OpenAlex",
-      "title": "Natural Products as Antioxidants: Molecular Mechanisms of Free Radical Scavenging, Redox Signaling, and Therapeutic Potential: A Review",
-      "authors": "KK Mueen Ahmed",
-      "journal": "Pharmacognosy Research",
-      "published_date": "2027-02-01",
-      "doi": "10.5530/pres.20270001",
-      "url": "https://doi.org/10.5530/pres.20270001",
-      "abstract": "Reactive oxygen and nitrogen species are continuously generated in living systems as byproducts of mitochondrial respiration, immune activation, and exposure to environmental stressors. When their production outpaces the capacity of cellular antioxidant defenses, the resulting oxidative stress damages lipids, proteins, and nucleic acids and contributes to the pathogenesis of cardiovascular disease, cancer, neurodegeneration, and aging. Natural products derived from plants, algae, and other dietary sources represent a structurally diverse reservoir of antioxidant molecules-including polyphenols, carotenoids, vitamins, and organosulfur compounds-that counteract oxidative damage through both direct free radical scavenging and indirect modulation of endogenous defense pathways. This review synthesizes current understanding of the biochemical mechanisms by which natural antioxidants act, including hydrogen atom transfer and electron transfer reactions characteristic of phenolic compounds, singlet oxygen quenching by carotenoids, and activation of the Nuclear factor erythroid 2-related factor 2 (Nrf2)-Kelch-like ECH-associated protein 1 (Keap1)-Antioxidant Response Element (ARE) pathway. It also examines more complex and at times contradictory evidence from clinical intervention trials, the phenomenon of pro-oxidant behavior at high concentrations, and the persistent challenge of poor bioavailability that limits translation of in vitro antioxidant activity into clinical benefit. Methodological considerations in antioxidant capacity assays are discussed, and priorities for future mechanistic and clinical research are outlined.",
-      "keywords": [
-        "aging"
-      ],
-      "ai_summary": {
-        "korean_title": "Natural Products as Antioxidants: Molecular Mechanisms of Free Radical Scavenging, Redox Signaling, and Therapeutic Potential: A Review",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
-      }
-    },
-    {
-      "id": "W7252417318",
-      "source": "OpenAlex",
-      "title": "Beyond Beauty: A Multidimensional Review of the Sacred Lotus (Nelumbo nucifera) in Culture, Ecosystems, and Medicine",
-      "authors": "Mamta Kumari, Anubhav Dubey, Niladry Sekhar Ghosh et al.",
-      "journal": "Pharmacognosy Research",
-      "published_date": "2027-02-01",
-      "doi": "10.5530/pres.20270044",
-      "url": "https://doi.org/10.5530/pres.20270044",
-      "abstract": "Lotus (Nelumbo nucifera Gaertn.) is grown worldwide. It has seeds, leaves, roots, and flowers. Lotus leaves (pronounced “He-Ye”) provide minerals and phytochemicals for food and medicinal. Pharmacokinetic information on Nelumbo nucifera Leaves' (NLEs) health benefits was examined. Nutrition and diet of NLEs are investigated. Including extensive tissue distribution, NLEs and critical components have good pharmacokinetics. Nelumbinis Folium fights obesity, diabetes, neuropathy, inflammation, cancer, liver protection, and more. The industrial uses of NLEs include meat, egg, dairy, pasta, drinks, fruit preservation, rice and meat zong, food packaging membranes, and health products. Further research and long-term clinical trials are needed to examine its physiochemical processes, safety, and bio-effects due to its unknown therapeutic efficacy and usefulness. Indian Ayurveda and Traditional Chinese Medicine eat and treat numerous diseases using Poddo (Nelumbo nucifera). Numerous phytochemistry and pharmacology studies have been published in the last two decades. We will research N. nucifera's neuropharmacological effects, psych activities, active constituents, and probable route of action, which have not been thoroughly studied. The survey uses Google Scholar, PubMed, Web of Science, ScienceDirect, and Scopus. N. nucifera may affect in vivo animal models and in vitro cells or enzymes via 5-HT2A receptor blockage, the GABAergic system, NCAM and GAP-43 expression modulation, skolin-stimulated cAMP generation, and more. Depressive, sedative-hypnotic, anxiolytic, analgesia-potentiating, anticonvulsant, antipsychotic, and memory-enhancing N. nucifera alkaloids. Although human clinical trial research is sparse, various studies have shown this plant and its constituents' neurotherapeutic potential.",
-      "keywords": [
-        "aging",
-        "diabetes",
-        "obesity"
-      ],
-      "ai_summary": {
-        "korean_title": "Beyond Beauty: A Multidimensional Review of the Sacred Lotus (Nelumbo nucifera) in Culture, Ecosystems, and Medicine",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
-      }
-    },
-    {
-      "id": "W7252457326",
-      "source": "OpenAlex",
-      "title": "Correlation of the Effects of Varied Degrees of Acute Heat on Electrocardiogram and Behavior of Rats",
-      "authors": "Anjali Kumari, Rakesh Kumar Sinha, Mihir Kumar Prasad et al.",
-      "journal": "Indian Journal of Pharmaceutical Education and Research",
-      "published_date": "2027-01-10",
-      "doi": "10.5530/ijper.20273759",
-      "url": "https://doi.org/10.5530/ijper.20273759",
-      "abstract": "Aim: Environmental heat alters the physiology of mammals, more specifically, the behavior and the morphology of the Electrocardiogram (ECG) subject. The objective of the current research work is to measure the impact of environmental temperature at three different ranges on the behavior and morphology of ECG waves of rats. Materials and Methods: A total of 32 male Wistar rats were divided into four groups (n=8 per group): control, 38°C, 40°C, and 42°C. Results: In contrast, R-wave amplitude remained relatively stable and the change was not statistically significant (p > 0.05). The heart rate significantly increased in the stress group of the rats. It is revealed that high environmental heat significantly changes the behavior and morphology of ECG waves of the subject, though it also depends on the level of environmental heat. The behavior analyses were performed just after the exposure in the Elevated Plus Maze (EPM) apparatus, the Open Field (OF), and the Y Maze. ECG waves were recorded after the removal of rats from the incubator using a Biopac MP45 recorder. Immobilisation significantly increased, and the number of rearing and time spent in the periphery decreased. Increase in the duration of transfer latency and percentage of time spent in closed arm and a significant decrease % in the percentage of time in open arm and the number of arms crossed, with an increase in body temperature. Conclusion: High environmental temperatures markedly alter rat behavior and ECG morphology, emphasizing careful interpretation in thermoregulatory studies.",
-      "keywords": [],
-      "ai_summary": {
-        "korean_title": "Correlation of the Effects of Varied Degrees of Acute Heat on Electrocardiogram and Behavior of Rats",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
-      }
-    },
-    {
-      "id": "W7162459794",
-      "source": "OpenAlex",
-      "title": "Blood Pressure Estimation Based on the Fusion of Features Extracted from Photoplethysmography and Electrocardiography Signals",
-      "authors": "N. Ghanbari, M. R. Pourmir",
-      "journal": "International Journal of Engineering",
-      "published_date": "2027-01-01",
-      "doi": "10.5829/ije.2027.40.01a.04",
-      "url": "https://doi.org/10.5829/ije.2027.40.01a.04",
-      "abstract": "In this paper a novel noninvasive procedure for blood pressure estimation according to the fusion of features extracted from photoplethysmography (PPG) and electrocardiography (ECG) signals is presented. The main goal of the suggested approach is to improve cardiovascular monitoring accuracy by exploiting the complementary information provided by these two physiological signals. In the proposed method PPG and ECG signals are first preprocessed, and a set of 21 blood pressure related physiological features is extracted. These features are then used as predictor variables (inputs) for a set of multivariate linear regression models to estimate blood pressure values. To assess the performance of the presented method, a dataset consisting of multiple signal recordings collected from different patients is utilized. Data preprocessing is carried out through principal component analysis (PCA) while feature dimensionality reduction and selection of the most informative features are achieved through stepwise linear regression. Finally three features exhibiting the highest correlation with blood pressure are identified and selected as the core features of the suggested approach. The effectiveness of the suggested approach is compared with existing methods, and the obtained results demonstrate that the suggested model achieves acceptable accuracy and satisfactory efficiency in blood pressure estimation.",
-      "keywords": [],
-      "ai_summary": {
-        "korean_title": "Blood Pressure Estimation Based on the Fusion of Features Extracted from Photoplethysmography and Electrocardiography Signals",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
-      }
-    },
-    {
-      "id": "W7162688019",
-      "source": "OpenAlex",
-      "title": "Electroacupuncture alleviates renal injury in hypertension by regulating the JAK2/STAT3 signaling pathway via m6A methylation of SOCS1.",
-      "authors": "Jian Wen, Zifeng Dai, Yuting Wang et al.",
-      "journal": "Histology and histopathology",
-      "published_date": "2027-01-01",
-      "doi": "10.14670/hh-25-099",
-      "url": "https://doi.org/10.14670/hh-25-099",
-      "abstract": "BACKGROUND: While electroacupuncture has been shown to improve renal injury associated with salt-sensitive hypertension, its mechanism of action requires elucidation. This study sought to elucidate the epigenetic regulation involved, specifically investigating how electroacupuncture modulates the JAK2/STAT3 inflammatory pathway through SOCS1 methylation in a salt-sensitive hypertensive rat model. METHODS: This study utilized a salt-sensitive hypertensive rat model. The rats were subjected to electroacupuncture at acupoints ST9 (Renying) and SP6 (Sanyinjiao) with a regimen of once-daily, five times per week for six weeks. Upon completion of the intervention, a series of biological assays was conducted to systematically evaluate the degree of renal injury. RESULTS: The results demonstrated that a high-salt diet successfully induced hypertensive renal injury in rats, accompanied by hyperactivation of the JAK2/STAT3 signaling pathway and enhanced inflammatory responses, which were associated with increased METTL3-mediated m6A methylation of SOCS1. CONCLUSION: This study highlights the clinical significance of electroacupuncture as a promising non-pharmacological intervention for hypertensive renal injury. Its therapeutic potential is largely mediated by the epitranscriptomic regulation of the METTL3/SOCS1-JAK2/STAT3 signaling axis.",
-      "keywords": [
-        "hypertension"
-      ],
-      "ai_summary": {
-        "korean_title": "Electroacupuncture alleviates renal injury in hypertension by regulating the JAK2/STAT3 signaling pathway via m6A methylation of SOCS1.",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
-      }
-    },
-    {
-      "id": "W7165795965",
-      "source": "OpenAlex",
-      "title": "LncRNA NRIR Promotes Myocardial Injury Through the miR-515-5p/SLC40A1 Axis: Diagnostic and Prognostic Implications in Acute Myocardial Infarction",
-      "authors": "Peng Wang, Yuling Ma, Peirong Zhang et al.",
-      "journal": "Korean Circulation Journal",
-      "published_date": "2027-01-01",
-      "doi": "10.4070/kcj.2025.0472",
-      "url": "https://doi.org/10.4070/kcj.2025.0472",
-      "abstract": "BACKGROUND AND OBJECTIVES: Acute myocardial infarction (AMI) remains an important driver of cardiovascular mortality. Long non-coding RNA negative regulator of interferon response (NRIR) has been implicated in oxidative stress and apoptotic pathways, but its role in AMI is not yet clear. This study aimed to explore the diagnostic and prognostic significance of NRIR and its potential molecular mechanism in AMI. METHODS: Two hundred twenty-six participants were enrolled, including 102 stable angina pectoris and 124 AMI patients. NRIR expression was quantified, and the diagnostic value was evaluated using receiver operating characteristic. Logistic regression was used to identify risk factors for major adverse cardiovascular events (MACE). H9c2 cardiomyocytes were subjected to oxygen-glucose deprivation (OGD). Cell viability, apoptosis, oxidative stress (ROS, MDA), and mitochondrial function (ATP, NADPH/NADP⁺) were assessed. The interactions between NRIR, miR-515-5p, and SLC40A1 were verified by dual-luciferase assays and functional rescue experiments. RESULTS: NRIR was upregulated in AMI case and showed good diagnostic performance. Elevated NRIR levels were independently associated with poor MACE. OGD increased NRIR expression and induced cell injury, whereas NRIR knockdown alleviated apoptosis, oxidative stress, and mitochondrial dysfunction. NRIR is directly bound to miR-515-5p, which targets SLC40A1. Inhibition of miR-515-5p counteracted the effects of NRIR knockdown. Overexpression of SLC40A1 reversed the effects of miR-515-5p mimic. The NRIR/miR-515-5p/SLC40A1 axis modulated OGD-induced cardiomyocyte injury. CONCLUSIONS: NRIR is elevated in AMI, correlates with cardiac injury, and promotes cardiomyocyte damage via the miR-515-5p/SLC40A1 axis; further large-scale studies are needed to confirm its diagnostic and prognostic value.",
-      "keywords": [],
-      "ai_summary": {
-        "korean_title": "LncRNA NRIR Promotes Myocardial Injury Through the miR-515-5p/SLC40A1 Axis: Diagnostic and Prognostic Implications in Acute Myocardial Infarction",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
-      }
-    },
-    {
-      "id": "W7167917943",
-      "source": "OpenAlex",
-      "title": "Postbiotics as Emerging Memory-Enhancing Agents: Molecular Mechanisms along the Gut–Brain–Synapse Axis",
-      "authors": "Patrycja Obrycka, Nikodem Oślizło, Agnieszka Frątczak et al.",
-      "journal": "Biocell",
-      "published_date": "2027-01-01",
-      "doi": "10.32604/biocell.2026.084626",
-      "url": "https://doi.org/10.32604/biocell.2026.084626",
-      "abstract": "Growing evidence indicates that the gut–brain axis plays a central role in cognitive regulation, with microbial metabolites acting as important mediators of neuronal function. This review examines how postbiotics—bioactive compounds produced by microorganisms, including short-chain fatty acids, indole derivatives, bacterial peptides, and extracellular vesicles—may influence memory-related processes and cognitive resilience. Particular attention is given to the molecular and intracellular mechanisms through which postbiotics interact with host targets, including G-protein–coupled receptors, the aryl hydrocarbon receptor, and epigenetic regulators. Activation of these pathways modulates signaling cascades such as mitogen-activated protein kinase/extracellular signal-regulated kinase (MAPK/ERK), phosphoinositide 3-kinase/protein kinase B (PI3K–Akt), and cyclic AMP response element-binding protein (CREB), which are associated with synaptic plasticity, neuronal survival, neurogenesis, and brain-derived neurotrophic factor activity. The review also highlights the role of postbiotics in regulating neuroinflammation, microglial activation, and blood–brain barrier integrity. Despite promising findings, the precise intracellular mechanisms remain incompletely understood and require further investigation to support future therapeutic strategies for cognitive disorders.",
-      "keywords": [],
-      "ai_summary": {
-        "korean_title": "Postbiotics as Emerging Memory-Enhancing Agents: Molecular Mechanisms along the Gut–Brain–Synapse Axis",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
-      }
-    },
-    {
-      "id": "W7213537970",
-      "source": "OpenAlex",
-      "title": "Differences in physical and technical match performances between youth and senior international players: tournament and positional trends",
-      "authors": "Abdullah Kılcı, Muhammed Emin Koç, Burcu Özdemir et al.",
-      "journal": "Biology of Sport",
-      "published_date": "2027-01-01",
-      "doi": "10.5114/biolsport.2026.163920",
-      "url": "https://doi.org/10.5114/biolsport.2026.163920",
-      "abstract": "This study examined the influence of competition category and chronological age on physical and technical match performance in players competing at the 2022 Senior and 2023 U20 and U17 FIFA Men's Football World Cups.A total of 156 matches were analysed using linear mixed-effects models, with possession percentage and match outcome included as contextual covariates. Analyses were conducted in two parts:(1) benchmarking performance across tournament and positional roles, and (2) evaluating variables across decimal age groups (U17, U20, 21.0-24.9,25.0-29.9,30.0-34.9, ≥ 35). Total distance (TD) was higher in U20 players than in U17 and senior players, whereas high-intensity running was higher in senior players than in younger groups, with clearer differences observed in Zone 5 and top speed (TS). Position-specific analyses showed greater high-intensity distances in U20, and Senior players compared with U17, particularly in wide defensive and midfield positions (p < 0.005). When analysed by decimal age groups, TD was higher in U20 players, whereas high-intensity running and TS differed across age groups, with the highest values observed in players aged 21-29 years (p < 0.05). Across tournaments and decimal age groups, older age groups demonstrated higher values in pass completion, total offers made, pressing indirect, and tackles won than U17 and U20 players (p < 0.05), whereas U17 players showed higher values in pressing direct and tackles made compared to older age groups (p < 0.05). Overall, after accounting for contextual factors, high-intensity performance displayed an inverted U-shaped distribution across age, while technical variables were higher in older age categories.",
-      "keywords": [],
-      "ai_summary": {
-        "korean_title": "Differences in physical and technical match performances between youth and senior international players: tournament and positional trends",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
-      }
-    },
-    {
-      "id": "W7223849340",
-      "source": "OpenAlex",
-      "title": "Red yeast-derived dietary carotenoids: biotechnological production, green recovery, bioavailability and applications in functional food systems",
-      "authors": "Nikolaos Kopsahelis, Beatriz Mirabili Santana, Pedro Garcia Pereira Silva et al.",
-      "journal": "Sustainable Food Technology",
-      "published_date": "2027-01-01",
-      "doi": "10.1039/d6fb00237d",
-      "url": "https://doi.org/10.1039/d6fb00237d",
-      "abstract": "A comprehensive overview of red-yeast derived carotenoids: from biotechnological production and green downstream strategies to health benefits, bioaccessibility/bioavailability, regulatory aspects and applications in functional foods.",
-      "keywords": [],
-      "ai_summary": {
-        "korean_title": "Red yeast-derived dietary carotenoids: biotechnological production, green recovery, bioavailability and applications in functional food systems",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
-      }
-    },
-    {
-      "id": "W7225309058",
-      "source": "OpenAlex",
-      "title": "A Comprehensive Overview of Bacopa monnieri Taxonomy, Constituents, Bioactivities, Herbal Formulations and Clinical Trials",
-      "authors": "Vishal Thakur, Vishnu Das, Shruti Thakur et al.",
-      "journal": "Pharmacognosy Reviews/Bioinformatics Trends/Pharmacognosy review",
-      "published_date": "2027-01-01",
-      "doi": "10.5530/phrev.20270069",
-      "url": "https://doi.org/10.5530/phrev.20270069",
-      "abstract": "B. monnieri, an herbal plant also referred to as brahmi, is an herb with medicinal and pharmacological active plant in traditional Indian medicinal history which has been broadly used in the an ancient ayurveda for improving memory, cognitive function, and neurological health. Brahmi is an ancient medicinal plant which used to prepare herbal formulations like brahmi ghritam, brahmi rasadi tailam, bacognize®, and bacomind®, which traditionally use in India for enhance memory and cognitive functions. This article provides a complete overview of B. monnieri taxonomy, ethnomedicinal uses, phytochemical constituents and their bioactivities, herbal formulation and clinical trials. The review focus on the basic cellular mechanisms responsible for its neuronal protective, antioxidant, oncoprotective, anti-alzheimer, anti-emetic, as well as cardioprotective activities along with major phytochemical constituents present in B. monnieri like bacoside A, bacoside B, luteolin, quercetin, β-sitosterol, betulinic acid, and stigmasterol. Recent clinical trial studies identified the cognitive, neurological, and physiological effects of B. monnieri which act as the scientific evidence proving its therapeutic potential. Overall, this review combines all information of B. monnieri phytochemistry, pharmacological activities, and clinical significance, which help to focus on its importance as a promising medicinal active plant.",
-      "keywords": [],
-      "ai_summary": {
-        "korean_title": "A Comprehensive Overview of Bacopa monnieri Taxonomy, Constituents, Bioactivities, Herbal Formulations and Clinical Trials",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
-      }
-    },
-    {
-      "id": "W7239726953",
-      "source": "OpenAlex",
-      "title": "An efficient hypoxia-tolerant photosensitizer targeting arginine metabolism for combating drug-resistant Staphylococcus aureus in diabetic foot infection",
-      "authors": "Yuetong Li, Jie Qiao, Ying Hua Jin et al.",
-      "journal": "Nanoscale Advances",
-      "published_date": "2027-01-01",
-      "doi": "10.1039/d6na00474a",
-      "url": "https://doi.org/10.1039/d6na00474a",
-      "abstract": "Diabetic foot infection (DFI) is characterized by robust biofilm formation and pronounced antibiotic resistance in Staphylococcus aureus (S. aureus), leading to high amputation and mortality rates and necessitating alternative anti-infective strategies. A hypoxia-tolerant photosensitizer, QTAE nanoparticles (NPs), is developed for photodynamic treatment of DFI. QTAE NPs exhibit favorable photophysical properties and efficiently generate reactive oxygen species (ROS) and singlet oxygen under light irradiation. Potent antibacterial activity is observed against S. aureus ATCC 25923 and methicillin-resistant S. aureus (MRSA), without detectable resistance after 40 consecutive passages. Mechanistically, QTAE NPs inhibit bacterial growth and biofilm formation by downregulating arcA, a key gene in the arginine catabolic mobile element pathway, thereby disrupting arginine metabolism in MRSA. In diabetic mouse models, QTAE NPs effectively eradicate MRSA infection and accelerate wound healing, accompanied by macrophage polarization from M1 to M2, reduced inflammation and oxidative stress, and increased Ki-67 expression, without observable toxicity to major organs. QTAE NPs thus represent a promising hypoxia-tolerant photodynamic platform for treating drug-resistant DFI.",
-      "keywords": [],
-      "ai_summary": {
-        "korean_title": "An efficient hypoxia-tolerant photosensitizer targeting arginine metabolism for combating drug-resistant Staphylococcus aureus in diabetic foot infection",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
-      }
-    },
-    {
-      "id": "W7239729140",
-      "source": "OpenAlex",
-      "title": "Effects of Apocynin, a NADPH Oxidase Inhibitor in Cardiac Disorders Caused by Cardiotoxicity",
-      "authors": "Mosayeb Pashaei, Marziyeh Hajishah, Setareh Dehkhodaei et al.",
-      "journal": "Research journal of pharmacognosy",
-      "published_date": "2027-01-01",
-      "doi": "10.22127/rjp.2026.582617.3226",
-      "url": "https://doi.org/10.22127/rjp.2026.582617.3226",
-      "abstract": "Cardiotoxicity caused by chemotherapy drugs can lead to dysfunction, arrhythmia, and heart failure, which can be due to oxidative stress caused by NADPH oxidase activity. Apocynin, a natural compound from Picrorhiza kurroa, inhibits NADPH oxidase and reduces oxidative damage, making it a promising candidate for cardioprotection. This narrative review summarizes evidence from preclinical studies on how apocynin protects against cardiotoxicity. We conducted an electronic search in English up to July 2026, which ultimately resulted in the inclusion of 100 studies from medical databases such as PubMed, Scopus, EMBSCPO, and ISC. Keywords used in this search included cardiovascular disorders, cardiotoxicity, apocynin, NADPH oxidases, and reactive oxygen species. This review explores mechanisms, such as NADPH oxidase-induced ROS reduction, changes in oxidative stress markers, and the preservation of cardiac structure and function by apocynin under cardiotoxicity conditions. It also reviews the types of NADPH oxidases in the cardiovascular system and their roles in cardiac pathologies. Finally, this review critically examines limitations, such as low bioavailability, and suggests strategies, such as targeted delivery, to enhance efficacy. Overall, the present work highlights the therapeutic potential of apocynin as an NADPH oxidase inhibitor in preventing cardiovascular injury caused by cardiotoxicity.",
-      "keywords": [],
-      "ai_summary": {
-        "korean_title": "Effects of Apocynin, a NADPH Oxidase Inhibitor in Cardiac Disorders Caused by Cardiotoxicity",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
-      }
-    },
-    {
-      "id": "W7242607922",
-      "source": "OpenAlex",
-      "title": "Plant-Derived Compounds in Cardiovascular Disease Therapy: A Focus on Pharmacokinetics and Pharmacodynamics",
-      "authors": "Shraddha M. Parab, Tabassum A. Patwegar, Aishwarya S. Shinde et al.",
-      "journal": "Advances in Pharmacology and Pharmacy",
-      "published_date": "2027-01-01",
-      "doi": "10.13189/app.2027.150105",
-      "url": "https://doi.org/10.13189/app.2027.150105",
-      "abstract": "Around the world, cardiovascular diseases (CVDs) are the main cause of mortality, and the pathophysiology underlying them involves oxidative stress, endothelial dysfunction, and inflammation. Terpenoids, alkaloids, polyphenols, flavonoids, and saponins are the naturally occurring phytoconstituents that act through diverse mechanisms for cardioprotection. But there are variations in the pharmacokinetics (PK) of different constituents such as poor bioavailability and rapid metabolism, which show limitations for clinical applications. This review article focuses on the PK and Pharmacodynamics (PD) of major phytoconstituents used in the treatment of cardiovascular diseases, clinical manifestations, and mechanisms of action at the molecular level of phytochemicals between the years 2000 and 2025. The article does focus on the effect of nano formulations and herb-drug interactions on bioavailability. To promote rational phytopharmacological design, pathways for information on absorption and metabolism to possible molecular targets (such as AMPK, eNOS, Nrf2, and NF-kB) must be facilitated both mechanistically and from a perspective. Eventually, proper understanding of these PK-PD profiles will be an important step in advancing the future of phytomedicine into cardiovascular treatment.",
-      "keywords": [],
-      "ai_summary": {
-        "korean_title": "Plant-Derived Compounds in Cardiovascular Disease Therapy: A Focus on Pharmacokinetics and Pharmacodynamics",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
-      }
-    },
-    {
-      "id": "W7249476557",
-      "source": "OpenAlex",
-      "title": "Effects of the Eight Weeks of Corrective Exercises with Music and with Laughter Therapy on Upper Crossed Syndrome and Related Electrical Activities in Female Employees",
-      "authors": "Homa Namour Mahboob, Nahid Koshraftar Yazdi, Fatemeh Alirezaei Noghondar et al.",
-      "journal": "Physical Treatments - Specific Physical Therapy",
-      "published_date": "2027-01-01",
-      "doi": "10.22034/ptj.2027.840.1",
-      "url": "https://doi.org/10.22034/ptj.2027.840.1",
-      "abstract": "",
-      "keywords": [
-        "exercise"
-      ],
-      "ai_summary": {
-        "korean_title": "Effects of the Eight Weeks of Corrective Exercises with Music and with Laughter Therapy on Upper Crossed Syndrome and Related Electrical Activities in Female Employees",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
-      }
-    },
-    {
-      "id": "W7249823684",
-      "source": "OpenAlex",
-      "title": "Systemic and intraperitoneal delivery of therapeutic oligonucleotides for ovarian cancer",
-      "authors": "Xinyang Shen, Qinyu Zhang, Jinyu Guo et al.",
-      "journal": "The Innovation Drug Discovery",
-      "published_date": "2027-01-01",
-      "doi": "10.59717/j.xinn-drugdisc.2026.100054",
-      "url": "https://doi.org/10.59717/j.xinn-drugdisc.2026.100054",
-      "abstract": "Ovarian cancer is one of the deadliest gynecologic malignancies, characterized by late diagnosis, frequent relapse, and platinum resistance. Therapeutic oligonucleotides, including antisense oligonucleotides, small interfering RNAs, and aptamers, enable sequence-specific targeting of oncogenes and pathogenic proteins that are difficult to address with conventional small molecules and antibodies. However, their clinical translation in ovarian cancer is challenged by extensive intraperitoneal dissemination, dense desmoplastic stroma, and an immunosuppressive tumor microenvironment, which can limit drug distribution, tissue penetration, and therapeutic efficacy. To overcome these barriers, we compared the characteristics of systemic administration and intraperitoneal local administration, emphasizing the use of biomarker-guided RNA combination therapy to jointly target multiple driver and resistance targets. In parallel, delivery routes should be matched to disease distribution to overcome heterogeneity and achieve sustained responses.",
-      "keywords": [],
-      "ai_summary": {
-        "korean_title": "Systemic and intraperitoneal delivery of therapeutic oligonucleotides for ovarian cancer",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
-      }
-    },
-    {
-      "id": "W7250205800",
-      "source": "OpenAlex",
-      "title": "Fisetin attenuates tunicamycin-induced endoplasmic reticulum stress and apoptosis in cardiomyocytes via Nrf2-associated anti-oxidant responses",
-      "authors": "Hui Chen, Mengze Du, Tianyu Chen et al.",
-      "journal": "Iranian journal of basic medical sciences.",
-      "published_date": "2027-01-01",
-      "doi": "10.22038/ijbms.2026.97010.20860",
-      "url": "https://doi.org/10.22038/ijbms.2026.97010.20860",
-      "abstract": "",
-      "keywords": [],
-      "ai_summary": {
-        "korean_title": "Fisetin attenuates tunicamycin-induced endoplasmic reticulum stress and apoptosis in cardiomyocytes via Nrf2-associated anti-oxidant responses",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
-      }
-    },
-    {
-      "id": "W7250230874",
-      "source": "OpenAlex",
-      "title": "Serum GM-CSF, interferon-andgamma;, zinc, copper, and iron in Iraqi men with atherosclerosis: A pilot case-control study",
-      "authors": "Samah A. S. Alkubaisi, Shakir F. T. Alaaraji",
-      "journal": "OpenAlex",
-      "published_date": "2027-01-01",
-      "doi": "10.22034/hbb.2027.03",
-      "url": "https://doi.org/10.22034/hbb.2027.03",
-      "abstract": "",
-      "keywords": [],
-      "ai_summary": {
-        "korean_title": "Serum GM-CSF, interferon-andgamma;, zinc, copper, and iron in Iraqi men with atherosclerosis: A pilot case-control study",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
-      }
-    },
-    {
-      "id": "W7250231069",
-      "source": "OpenAlex",
-      "title": "Association Between Ultrasonographic Soleus Muscle Thickness and Hepatic Steatosis Severity: A Retrospective Cross-Sectional Study",
-      "authors": "Adil Aytaç, Hüseyin Kasapoğlu, Bahar Yanık et al.",
-      "journal": "The European Research Journal",
-      "published_date": "2027-01-01",
-      "doi": "10.18621/eurj.1375",
-      "url": "https://doi.org/10.18621/eurj.1375",
-      "abstract": "Objective: To evaluate the association between ultrasonographically measured soleus muscle thickness and the severity of hepatic steatosis. Methods: This retrospective, cross-sectional study included 147 adults who underwent both abdominal and lower-extremity venous Doppler ultrasonography. Hepatic steatosis was graded from 0 to 3 according to established ultrasonographic criteria, with Grade 0 representing the nonsteatotic reference group. Bilateral proximal, maximal, and distal soleus muscle thicknesses were measured, and overall mean soleus muscle thickness was calculated. Associations with hepatic steatosis severity were assessed using trend analysis, Spearman rank correlation, multivariable ordinal logistic regression, and receiver operating characteristic (ROC) curve analysis. Results: Proximal, maximal, and overall mean soleus muscle thicknesses demonstrated significant progressive decreases with increasing hepatic steatosis severity (all P < .001). Overall mean soleus muscle thickness showed a moderate inverse correlation with hepatic steatosis grade (ρ = −0.53; P < .001). After adjustment for age, sex, body mass index, diabetes mellitus, hypertension, and dyslipidemia, overall mean soleus muscle thickness remained independently associated with hepatic steatosis severity (odds ratio, 0.76; 95% CI, 0.66-0.88; P < .001). An overall mean soleus muscle thickness of ≤20.1 mm predicted moderate-to-severe hepatic steatosis (Grades 2-3) with 78.3% sensitivity and 74.7% specificity (area under the curve, 0.81; 95% CI, 0.73-0.87; P < .001). Conclusions: Ultrasonographically measured soleus muscle thickness was inversely associated with hepatic steatosis severity, and this association remained significant after adjustment for major demographic, anthropometric, and metabolic covariates. These findings suggest a potential role for soleus muscle thickness as a complementary imaging parameter in the assessment of ultrasonographic hepatic steatosis severity.",
-      "keywords": [
-        "aging",
-        "diabetes",
-        "hypertension"
-      ],
-      "ai_summary": {
-        "korean_title": "Association Between Ultrasonographic Soleus Muscle Thickness and Hepatic Steatosis Severity: A Retrospective Cross-Sectional Study",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
-      }
-    },
-    {
-      "id": "W7250249384",
-      "source": "OpenAlex",
-      "title": "Safety, Tolerability, and Biologic Outcomes of Semaglutide and Tirzepatide for Obesity: A Systematic Scoping Review of Adverse Events, Biomarkers, Inflammation, and Evidence Gaps",
-      "authors": "Fouzy Lesloom, Norshafarina Binti Shari",
-      "journal": "OpenAlex",
-      "published_date": "2027-01-01",
-      "doi": "10.22034/hbb.2027.08",
-      "url": "https://doi.org/10.22034/hbb.2027.08",
-      "abstract": "",
-      "keywords": [
-        "obesity"
-      ],
-      "ai_summary": {
-        "korean_title": "Safety, Tolerability, and Biologic Outcomes of Semaglutide and Tirzepatide for Obesity: A Systematic Scoping Review of Adverse Events, Biomarkers, Inflammation, and Evidence Gaps",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
-      }
-    },
-    {
-      "id": "W7250345214",
-      "source": "OpenAlex",
-      "title": "A parallel multi-pore filter device for rapid analysis of extracellular vesicle size subpopulations",
-      "authors": "Silvia López-Sarrio, Andoni Egurrola, Alberto Izpizua et al.",
-      "journal": "Nanoscale",
-      "published_date": "2027-01-01",
-      "doi": "10.1039/d6nr02815b",
-      "url": "https://doi.org/10.1039/d6nr02815b",
-      "abstract": "Extracellular vesicles (EVs) are heterogeneous membrane-bound particles involved in intercellular communication and represent promising biomarkers and therapeutic targets. Their diversity in size, biogenesis, and molecular cargo complicates their isolation and characterization. Here, we present a rapid size-based fractionation approach using parallel membrane filters with defined pore sizes, followed by direct immunoblot analysis on each filter to evaluate EV subpopulations under different cellular conditions. The parallel multi-pore filter device was developed to enable rapid, parallel, size-based fractionation of EVs using defined membrane pore sizes. The platform consists of a 16-well architecture driven by compressed air (5.5 bar) and fabricated from stainless steel/polycarbonate components, integrating Supor™ polyethersulfone (PES) membranes with pore sizes of 100, 200, and 450 nm. Conditioned media from HepG2, LNCaP, Huh7, and primary mouse hepatocytes were evaluated using the device. Immunoblotting was performed using antibodies against CD63, CD9, CD81 and COX IV and quantified by ROI-based densitometry. The device demonstrates efficient size-dependent fractionation using fluorescent beads (100-500 nm) in both sequential and paired configurations, confirming selective retention with minimal cross-interference between size populations. Blank controls confirmed assay specificity. The same size-resolved separation was reproduced in conditioned media, where EVs from different cell origins were consistently distributed across membrane fractions according to size. This analysis revealed reproducible, cell type-dependent secretion profiles, with marked enrichment in LNCaP-derived samples. COX IV was undetectable, indicating the absence of cellular debris. Finally, EV-associated markers were detected in serum and urine, as examples of biofluids that can be analyzed with the device, including both spiked-in exogenous and endogenous EVs. The system showed good reproducibility (CV: 14-27%) and signal proportionality to the cell number. Chemotherapy-induced stress altered EV release profiles in a treatment- and cell-dependent manner, and hepatocyte injury models confirmed dynamic changes in EV subpopulations. The parallel multi-pore filter device provides a robust, scalable, and reproducible platform for the parallel size-based separation of EVs. The system facilitates direct molecular profiling of EV subpopulations and enables the quantification of EV release dynamics. Furthermore, it represents a versatile and non-invasive tool for detecting cell type-specific differences and monitoring cellular stress or damage across diverse biological systems.",
-      "keywords": [],
-      "ai_summary": {
-        "korean_title": "A parallel multi-pore filter device for rapid analysis of extracellular vesicle size subpopulations",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
-      }
-    },
-    {
-      "id": "W7254257350",
-      "source": "OpenAlex",
-      "title": "Aficamten for nonobstructive hypertrophic cardiomyopathy: Clinical progress and remaining questions",
-      "authors": "Siqi Jia, Tie Chang",
-      "journal": "The Innovation Medicine",
-      "published_date": "2027-01-01",
-      "doi": "10.59717/j.xinn-med.2027.100318",
-      "url": "https://doi.org/10.59717/j.xinn-med.2027.100318",
-      "abstract": "",
-      "keywords": [],
-      "ai_summary": {
-        "korean_title": "Aficamten for nonobstructive hypertrophic cardiomyopathy: Clinical progress and remaining questions",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
-      }
-    },
     {
       "id": "pmid_43233397",
       "source": "PubMed",
@@ -453,12 +17,12 @@
         "arterial stiffness"
       ],
       "ai_summary": {
-        "korean_title": "Association Between Park Availability and Health Facilities Near Residences With Functional and Cardiovascular Parameter in Patients With Peripheral Artery Disease.",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
+        "korean_title": "말초동맥질환 환자에서 거주지 주변 공원 및 보건시설 접근성과 기능적·심혈관 지표의 연관성",
+        "one_line_summary": "말초동맥질환 환자에서 거주지 주변의 공원 접근성은 보행 능력 등 신체 기능 향상과 유의한 연관이 있었다.",
+        "objective": "본 연구는 말초동맥질환(PAD) 환자를 대상으로 거주지 인근의 공원 및 공공 보건시설(PHU) 접근성이 환자의 기능적 및 심혈관 건강 지표에 미치는 영향을 규명하고자 하였다.",
+        "methodology": "총 181명의 말초동맥질환 환자(평균 연령 66세, 발목상완지수 0.56)를 대상으로 한 단면 관찰 연구로 진행되었다. 지리정보시스템(GeoSampa)을 활용해 거주지 반경 500m 내 공원과 보건시설의 수를 산출하고, 6분 보행 검사(6MWT), 4m 보행 검사 등 신체 기능과 혈압·동맥경화도 등 심혈관 지표를 측정하여 다중선형회귀분석으로 연관성을 분석했다.",
+        "key_results": "분석 결과, 공원 접근성이 높을수록 6분 보행 검사의 총 보행 거리(β=65.5) 및 예측치(β=15.6)가 유의하게 증가하였고, 4m 보행 시간(일반 및 빠르게 걷기)은 유의하게 감소하였다. 반면, 공원 수와 보건시설 접근성은 심혈관 건강 지표와는 유의한 연관성을 보이지 않았다.",
+        "conclusion": "말초동맥질환 환자에게 거주지 주변의 공원과 같은 녹지 환경 제공은 신체 기능 및 보행 능력 개선에 긍정적인 영향을 미치는 것으로 나타났다."
       }
     },
     {
@@ -478,12 +42,12 @@
         "metabolic syndrome"
       ],
       "ai_summary": {
-        "korean_title": "Effects of Exergame Intervention on Arterial Stiffness in Adults With Metabolic Syndrome: Pilot Randomized Trial.",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
+        "korean_title": "대사증후군 성인을 위한 기능성 게임(Exergame) 중재가 동맥 경직도에 미치는 영향: 예비 무작위 대조 시험",
+        "one_line_summary": "12주간의 러닝 기반 기능성 게임 중재는 대사증후군 성인의 동맥 경직도를 유의하게 개선하고 심폐 체력을 향상시켰다.",
+        "objective": "본 연구는 대사증후군 성인을 대상으로 12주간의 러닝 기반 기능성 게임(exergame) 중재가 동맥 경직도, 심폐 체력(CRF), 심박동수 회복(HRR)에 미치는 예비 효과와 타당성을 평가하고자 하였다.",
+        "methodology": "대사증후군 환자 43명을 대상으로 한 파일럿 무작위 대조 시험으로, 기능성 게임 그룹(21명)은 주 3회, 회당 40분씩 12주간 운동을 수행하였고 대조군(22명)은 일상생활을 유지하였다. 주요 측정 지표로는 상완-발목 맥파전파속도(baPWV), 최대 산소 섭취량, 심박동수 회복(HRR)을 평가하였다.",
+        "key_results": "12주 후 기능성 게임 그룹은 대조군에 비해 우측 baPWV(-124.02 cm/s, P=.04)와 좌측 baPWV(-100.48 cm/s, P=.04)가 유의하게 감소하였고, 최대 산소 섭취량도 크게 향상되었다(+4.35 mL/kg/min, P<.001). 다만 심박동수 회복(HRR) 지표는 두 그룹 간 통계적으로 유의한 차이가 없었다.",
+        "conclusion": "러닝 기반 기능성 게임은 높은 순응도와 안전성을 바탕으로 대사증후군 환자의 혈관 건강 및 심폐 기능을 개선하는 실효성 있는 운동 중재 전략으로 활용될 수 있다."
       }
     },
     {
@@ -501,12 +65,12 @@
         "diabetes"
       ],
       "ai_summary": {
-        "korean_title": "Vascular calpain signaling contributes to diabetes-derived microparticles-induced endothelial dysfunction.",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
+        "korean_title": "당뇨병 유래 미세입자에 의한 혈관 내피세포 기능장애에서 혈관 칼파인 신호전달의 역할",
+        "one_line_summary": "당뇨병 유래 미세입자는 혈관 내피세포의 ICAM-1 발현과 칼파인 신호전달을 활성화하여 내피기능 장애를 유발한다.",
+        "objective": "본 연구는 당뇨병 유래 미세입자(MP)가 유발하는 혈관 내피세포 기능장애 과정에서 혈관 내 칼파인(calpain) 신호전달 경로가 기여하는 바를 규명하고자 하였다.",
+        "methodology": "스트렙토조토신 유도 당뇨병 마우스와 대조군 마우스로부터 미세입자와 흉부 대동맥을 분리하였으며, 아세틸콜린 유도 내피 의존성 이완 반응을 통해 혈관 기능을 평가하고 ICAM-1 및 칼파인 억제제를 처리하여 그 영향을 측정하였다.",
+        "key_results": "당뇨병 유래 미세입자는 대조군에 비해 내피세포 이완 기능을 유의하게 손상시켰으며, ICAM-1 발현과 calpain-1 단백질 발현을 증가시켰다. 칼파인 억제제인 PD150606 처리는 이러한 당뇨병 유래 미세입자에 의한 내피기능 장애와 ICAM-1 및 calpain-1의 증가를 효과적으로 억제하였다.",
+        "conclusion": "당뇨병 유래 미세입자에 의한 혈관 내피기능 장애는 미세입자 자체보다는 혈관 내재적 칼파인 신호전달과 ICAM-1의 상호작용에 의해 매개되며, 이는 당뇨병성 심혈관 합병증 치료의 새로운 표적이 될 수 있음을 시사한다."
       }
     },
     {
@@ -524,12 +88,12 @@
         "diabetes"
       ],
       "ai_summary": {
-        "korean_title": "Integrating pregnancy as a cardiovascular stress test: long-term maternal cardiovascular risk and mechanistic insights.",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
+        "korean_title": "임신을 심혈관 부하 검사로 활용하기: 장기적 모성 심혈관 위험과 기전적 통찰",
+        "one_line_summary": "이상 임신 결과는 향후 모성의 심혈관 질환 위험을 증가시키며, 임신은 잠재적 취약성을 드러내는 자연적 부하 검사로 작용한다.",
+        "objective": "본 연구는 임신성 고혈압 장애, 임신성 당뇨병 등 이상 임신 결과(APO)가 향후 모성의 장기적 심혈관 질환(CVD) 위험에 미치는 영향과 그 이면의 생리학적 기전을 규명하고자 함.",
+        "methodology": "대규모 인구 기반 연구들의 문헌 고찰을 통해 APO와 미래 CVD 간의 연관성을 분석하고, 혈관 및 내피 기능 이상, 면역·염증 신호전달, 대사 조절 장애 등 다면적인 기전을 종합적으로 검토함.",
+        "key_results": "APO 경험 여성은 향후 심혈관 질환 위험이 유의하게 증가하며, 전통적인 심장대사 위험 요소들만으로는 이러한 초과 위험을 온전히 설명할 수 없는 것으로 나타남.",
+        "conclusion": "임신을 여성의 심혈관 건강을 평가하는 자연적인 부하 검사로 통합함으로써 향후 임상 진료에서의 위험 계층화 및 예방 전략을 크게 개선할 수 있음."
       }
     },
     {
@@ -547,12 +111,12 @@
         "hypertension"
       ],
       "ai_summary": {
-        "korean_title": "Endophilin A2 improves endothelial dysfunction by counteracting eNOS proteasomal degradation.",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
+        "korean_title": "내피세포 특이적 엔도필린 A2는 eNOS의 프로테아소마 분해를 억제하여 고혈압 및 내피기능부전을 개선한다",
+        "one_line_summary": "엔도필린 A2는 eNOS의 유비퀴틴화를 막아 안정성을 유지함으로써 고혈압과 내피기능부전을 개선한다.",
+        "objective": "본 연구는 심혈관계에 풍부하게 존재하는 엔도필린 A2(EndoA2)가 혈압 항상성 유지 및 내피산화질소합성효소(eNOS)의 단백질 안정성 조절에 미치는 기전을 규명하고자 하였다.",
+        "methodology": "전신 및 내피세포 특이적 EndoA2 유전자 Knockout 마우스와 고혈압 동물 모델을 활용하였으며, 방사선 텔레메트리, 조직학적·분자생물학적 분석 기법을 동원하여 혈압, 혈관 리모델링, 내피의존성 혈관이완능 등을 측정하였다.",
+        "key_results": "EndoA2 결손은 자발성 고혈압, 혈관 리모델링, 내피기능부전을 유발한 반면, EndoA2 과발현은 이를 유의하게 개선하였다. 기전적으로 EndoA2는 eNOS와 상호작용하여 E3 유비퀴틴 리가제인 Itch와의 결합을 억제함으로써 eNOS의 K48 연쇄 유비퀴틴화와 분해를 막아 단백질을 안정화시켰다.",
+        "conclusion": "EndoA2는 Itch 의존적 유비퀴틴화를 길항하여 eNOS 안정성을 조절하는 핵심 인자이며, PRD 모방 펩타이드는 고혈압 및 내피기능부전 치료를 위한 새로운 표적으로 활용될 수 있다."
       }
     },
     {
@@ -570,12 +134,12 @@
         "hypertension"
       ],
       "ai_summary": {
-        "korean_title": "Disrupted erythrocyte S1P-eNOS axis promotes hypoxia, hypertension and fibrosis in obstructive sleep apnoea-hypopnoea syndrome.",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
+        "korean_title": "폐쇄성 수면무호흡증 환자에서 적혈구 S1P-eNOS 축의 손상이 저산소증, 고혈압 및 섬유화를 촉진하는 기전",
+        "one_line_summary": "폐쇄성 수면무호흡증 환자의 적혈구 기능 장애는 S1P-eNOS 축의 손상으로 유발되며, 이는 저산소증과 고혈압을 촉진한다.",
+        "objective": "본 연구는 폐쇄성 수면무호흡증(OSAHS) 진행 과정에서 적혈구(RBC)가 일차적 저산소 센서 및 병태생리적 매개체로서 작용하는지 규명하고, 초기 바이오마커와 표적 치료 전략을 발굴하고자 했다.",
+        "methodology": "대규모 OSAHS 코호트와 대조군을 대상으로 적혈구 산소 방출 능력, 일산화질소(NO) 생리활성, 대사체학 및 아르기닌 플럭스를 분석하였으며, 미세유체 시스템을 이용한 쥐 대동맥 내피세포 기능 평가와 적혈구 특이적 SphK1 결손 마우스 모델을 활용하였다.",
+        "key_results": "OSAHS 환자의 적혈구는 포도당 및 아르기닌 대사 장애로 인해 산소 전달 능력이 저하되고 산화 스트레스가 증가했으며, S1P 및 AMPK 활성 감소로 eNOS 인산화와 세포질 이동이 차단되어 NO 생성이 억제되었다. 전임상 모델에서 아르기나제 억제제(nor-NOHA) 투여는 적혈구 NO 생리활성과 산소 전달을 회복시키고 혈압을 정상화하며 조직 섬유화를 예방했다.",
+        "conclusion": "OSAHS는 S1P 매개 산소 전달 및 eNOS 신호전달이 손상된 전신성 적혈구 질환이며, 관련 대사물질(S1P, 스핑고신, 아르기닌)은 조기 진단 바이오마커로서 혈관 보호를 위한 치료 표적을 제공한다."
       }
     },
     {
@@ -592,12 +156,12 @@
         "hypertension"
       ],
       "ai_summary": {
-        "korean_title": "Parathyroid hormone and carotid vascular phenotypes in non-dialysis CKD: Plaque burden versus wall strain.",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
+        "korean_title": "비투석 만성콩팥병 환자에서 부갑상선호르몬과 경동맥 혈관 표현형: 경동맥 플라크와 혈관벽 변형률의 연관성",
+        "one_line_summary": "비투석 만성콩팥병 환자에서 높은 부갑상선호르몬 수치는 경동맥 플라크 부하와 독립적으로 연관되었습니다.",
+        "objective": "본 연구는 부갑상선호르몬(PTH)이 비투석 만성콩팥병 환자의 구조적 혈관 질환인 경동맥 플라크와 기능적 혈관 질환인 경동맥 벽 변형률에 각각 독립적으로 미치는 영향을 규명하고자 하였습니다.",
+        "methodology": "87명의 비투석 만성콩팥병 환자를 대상으로 한 단면 연구로, 초음파를 통해 경동맥 플라크, 경동맥 내막-중막 두께(cIMT), 벽 변형률을 평가하였습니다. eGFR, 고혈압, 연령, 성별을 보정한 로지스틱 회귀분석 및 선형 모델을 사용하여 PTH와 혈관 지표 간의 연관성을 분석하였습니다.",
+        "key_results": "총 36명(41%)에서 플라크가 관찰되었으며, PTH는 보정 후 플라크 존재와 독립적인 연관성을 보였습니다(교차비 1.93, p=0.025). 반면, PTH는 경동맥 벽 변형률과는 유의한 연관성이 없었으며(p=0.697), 11가지 위험 요인 중 오직 PTH만이 플라크 점수(H score)와 유의하게 상관관계가 있었습니다(q=0.045).",
+        "conclusion": "비투석 만성콩팥병 환자에서 높은 부갑상선호르몬은 경동맥 벽 변형률이 아닌 경동맥 플라크 부하와 독립적으로 연관되어 있으며, 이는 CKD 환자의 심혈관 위험 평가에서 PTH의 임상적 중요성을 시사합니다."
       }
     },
     {
@@ -615,12 +179,12 @@
         "hypertension"
       ],
       "ai_summary": {
-        "korean_title": "Endothelial TET2 Limits Hypertensive Cardiac Remodelling and Independently Regulates EDN1 and CXCL12.",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
+        "korean_title": "내피세포 TET2가 고혈압성 심장 리모델링과 EDN1 및 CXCL12 발현에 미치는 영향",
+        "one_line_summary": "내피세포 TET2 결핍은 고혈압성 심근 비대와 간질성 섬유화를 악화시키며 EDN1과 CXCL12를 독립적으로 조절한다.",
+        "objective": "본 연구는 고혈압 유발 심장 리모델링 과정에서 내피세포 특이적 TET2의 역할을 규명하고, 관련 하위 표적 유전자인 EDN1 및 CXCL12의 조절 기전을 밝히고자 하였다.",
+        "methodology": "유도 가능형 내피세포 특이적 Tet2  knockout(결핍) 마우스 모델을 활용하여 만성 안지오텐신 II(Angiotensin II)를 주입한 후, 심장 조직학적 변화, 전사체 프로파일링 및 체외(in vitro) 기능 분석을 수행하여 세포외기질 및 내피세포 신호전달 변화를 측정하였다.",
+        "key_results": "혈압 상승 정도가 유사함에도 불구하고, 내피세포 TET2 결핍 마우스는 더 심한 심근 비대와 간질성 섬유화를 나타내었다. 전사체 분석 결과 내피세포에서 EDN1과 CXCL12의 유도가 확인되었으며, 이들은 TET2에 의해 각각 독립적으로 하향 조절되어 내피세포 자율적 기질 리모델링과 부분비(paracrine) 신호를 매개하는 것으로 나타났다.",
+        "conclusion": "내피세포 TET2는 자율적 및 부분비 신호 프로그램을 조율하여 고혈압성 심장 리모델링을 억제하는 핵심 조절자이며, 이는 공통된 DNA 탈메틸화가 아닌 유전자 부위 특이적 크로마틴 기전을 통해 이루어진다."
       }
     },
     {
@@ -637,12 +201,127 @@
         "obesity"
       ],
       "ai_summary": {
-        "korean_title": "Maternal obesity is associated with a biomarker and Doppler pattern suggestive of altered placental vascular adaptation.",
-        "one_line_summary": "자동 요약 생성에 실패했습니다. 원문 링크를 확인해 주세요.",
-        "objective": "-",
-        "methodology": "-",
-        "key_results": "-",
-        "conclusion": "-"
+        "korean_title": "모체 비만이 태반 혈관 순응도 변화를 시사하는 생체지표 및 도ppler 패턴에 미치는 영향",
+        "one_line_summary": "모체 비만은 임신 3분기 동안 혈전, 염증, 내피 기능 장애 및 자궁태반-태아 혈관 저항의 유의한 증가와 연관이 있다.",
+        "objective": "본 연구는 모체 비만이 태반 염증, 산화 스트레스, 내피 기능 장애 및 혈관 적응 변화를 유발하는지, 그리고 이들이 제3분기에 조화로운 생체지표 및 도플러 패턴으로 공존하는지 규명하고자 하였다.",
+        "methodology": "우즈베키스탄 사마르칸트에서 비만 임신부 100명과 대조군 50명을 대상으로 한 전향적 관찰 비교 연구를 수행하였다. 임신 28주 0일에서 36주 6일 사이에 지혈, 염증, 산화 스트레스, 내피, 초음파 및 도플러 지표를 측정하였고, 공변량 보정 및 다중검정 보정을 적용하였다.",
+        "key_results": "모체 비만은 보정 후 대조군에 비해 D-dimer, fibrinogen, MDA, IL-6, TNF-α, ET-1, 자궁동맥 및 빗장동맥 박동지수(PI)의 유의한 증가를 보였으며, ATR, eNOS, 중대뇌동맥 PI, 뇌-태반 비율(CPR)은 유의하게 감소하였다. 비만 단계가 높을수록 D-dimer, fibrinogen, 탯줄동맥 PI가 독립적으로 증가하였다.",
+        "conclusion": "모체 비점은 지혈, 염증, 내피 및 자궁태반-태아 혈관 지표 전반에 걸쳐 다중 영역의 비정상적인 혈관 패턴과 연관되어 있으며, 이는 향후 산모와 신생아 예후 개선을 위한 임상적 주의가 필요함을 시사한다."
+      }
+    },
+    {
+      "id": "pmid_43212803",
+      "source": "PubMed",
+      "title": "Sex Differences in the Role of Telomere Length and Vascular Aging.",
+      "authors": "Kehmeier MN, DuBose L, Babcock M et al.",
+      "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "published_date": "2026-Dec-18",
+      "doi": "10.1152/japplphysiol.90246.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212803/",
+      "abstract": "Vascular aging, characterized by endothelial dysfunction and increased carotid artery intima-media thickness (IMT), is associated with an increased cardiovascular disease (CVD) risk. Telomeres, protective DNA caps at the ends of chromosomes, play a critical role in cellular aging and vascular health. Shortened leukocyte telomere length (LTL) is associated with vascular aging and increased CVD risk. Because women have longer LTL than men, a difference partly attributed to sex hormones, we investigated sex differences in the relation between LTL and vascular aging, while accounting for menopausal status in women. Endothelial function (brachial artery flow-mediated dilation [FMD]), carotid IMT (ultrasound), and LTL (quantitative real-time PCR) were measured in healthy young men (n=20, 30±4y) and women (premenopausal; n=19, 30±6y), and middle-age/older men (n=36, 61±7y) and women (n=47, 55±5y) (n= 24 perimenopausal; and n= 23 postmenopausal). In the pooled cohort, women had higher FMD (p<0.001), lower IMT (p=0.01), and tended to have longer LTL than men (p=0.06). When examining sex differences by age group, women still had higher FMD than men in both age groups; sex differences in IMT and LTL were present only in middle-age/older (p<0.0001). Excluding perimenopausal women abolished sex differences in FMD and IMT in middle-age/older. LTL was weakly correlated with FMD (r=0.18, p=0.05) and IMT (r=-0.28, p=0.002), driven by associations in women (r=0.22, p=0.07; r=-0.36, p=0.004, respectively) and not men (r=0.05, p=0.73; r=-0.18, p=0.18, respectively). Telomeres may play a greater role in women's vascular aging than in men. This highlights that mechanisms linking cellular aging and vascular health may operate differently between sexes and with aging.",
+      "keywords": [
+        "endothelial function",
+        "aging"
+      ],
+      "ai_summary": {
+        "korean_title": "텔로미어 길이와 혈관 노화에서의 성별 차이: 세포 노화와 심혈관 건강의 연관성",
+        "one_line_summary": "텔로미어 길이는 남성과 달리 여성의 혈관 노화 및 기능에 더 큰 영향을 미치는 것으로 나타났다.",
+        "objective": "본 연구는 백혈구 텔로미어 길이(LTL)와 혈관 노화(내피세포 기능 및 경동맥 내중막 두께) 간의 관계에서 성별에 따른 차이를 규명하고, 여성의 경우 폐경 상태의 영향을 고려하고자 하였다.",
+        "methodology": "건강한 젊은 남성(n=20), 젊은 여성(n=19), 중년/노년 남성(n=36), 중년/노년 여성(n=47) 등 총 122명을 대상으로 하였다. 상완동맥 혈류매개확장반응(FMD), 초음파를 이용한 경동맥 IMT, 그리고 실시간 정량 PCR을 통한 LTL을 측정하여 분석했다.",
+        "key_results": "전체 코호트에서 여성은 남성보다 높은 FMD(p<0.001)와 낮은 IMT(p=0.01)를 보였으나, 텔로미어 길이와 FMD(r=0.18, p=0.05) 및 IMT(r=-0.28, p=0.002) 간의 상관관계는 남성이 아닌 여성(각각 r=0.22, r=-0.36)에서 두드러지게 나타났다.",
+        "conclusion": "텔로미어는 남성보다 여성의 혈관 노화 과정에서 더 중요한 역할을 하며, 세포 노화와 혈관 건강을 연결하는 메커니즘은 성별과 노화에 따라 다르게 작용함을 시사한다."
+      }
+    },
+    {
+      "id": "pmid_43210592",
+      "source": "PubMed",
+      "title": "Markedly elevated hs-cTnI with normal echocardiography in an 18-year-old with severe diabetic ketoacidosis: A case report of probable myocardial injury.",
+      "authors": "Yin Y, Yang N",
+      "journal": "Medicine",
+      "published_date": "2026-Dec-18",
+      "doi": "10.1097/MD.0000000000051980",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210592/",
+      "abstract": "Myocardial injury related to severe diabetic ketoacidosis (DKA) is well documented in adults but rare in adolescents. Most reported cases are accompanied by echocardiographic abnormalities, including reduced ejection fraction and wall motion abnormalities. Herein, we present an 18-year-old male with type 1 diabetes who developed marked elevation of high-sensitivity troponin I and dynamic electrocardiogram (ECG) changes after severe DKA correction, despite normal echocardiographic assessments and normal B-type natriuretic peptide. The patient presented to the hospital with a 20-hour history of nausea, vomiting, fatigue, and poor appetite. The patient was diagnosed with severe DKA. His high-sensitivity troponin I peaked at 11.3262 ng/mL on hospital day 2 after acidosis correction, accompanied by mild ST-segment elevation and T-wave abnormalities. Echocardiograms showed preserved cardiac function, and B-type natriuretic peptide remained within normal limits. Standard management for severe DKA was administered, with serial cardiac biomarker and ECG monitoring. All cardiac examinations and biomarkers returned to normal at the 1-month follow-up. This case describes probable severe DKA-related myocardial injury with normal echocardiography in an 18-year-old. Notably, myocardial injury biomarkers and echocardiographic findings are not always parallel; the former may reflect early or milder myocardial injury. Dynamic monitoring of ECG and cardiac biomarkers is warranted, and a favorable short-term prognosis may be expected.",
+      "keywords": [
+        "cardiac function",
+        "diabetes"
+      ],
+      "ai_summary": {
+        "korean_title": "중증 당뇨병성 케톤산증 환자에서 심초음파가 정상이었음에도 현저히 상승한 고감도 심장 트로포닌 I: 증례 보고",
+        "one_line_summary": "중증 당뇨병성 케톤산증 청소년에서 심초음파가 정상이더라도 심장 표지자는 현저히 상승할 수 있다.",
+        "objective": "본 연구는 중증 당뇨병성 케톤산증(DKA)을 겪은 청소년 환자에서 심초음파 소견이 정상임에도 불구하고 고감도 심장 트로포닌 I(hs-cTnI)이 현저히 상승한 드문 심근 손상 증례를 보고하고자 하였다.",
+        "methodology": "18세 1형 당뇨병 남성 환자를 대상으로 중증 DKA 교정 후 hs-cTnI 수치, 심전도(ECG) 변화, 심초음파 및 B형 나트륨이뇨펩타이드(BNP)를 측정하여 임상 경과를 분석하였다.",
+        "key_results": "환자의 hs-cTnI는 산증 교정 후 2일째에 11.3262 ng/mL로 정점을 찍었으며 경미한 ST절 상승과 T파 이상이 동반되었으나, 심초음파상 심기능은 유지되었고 BNP는 정상 범위를 유지하였다.",
+        "conclusion": "당뇨병성 케톤산증 환자에서 심장 표지자와 심초음파 결과가 항상 일치하지 않으므로, 초기 미세한 심근 손상 평가를 위해 동적 심전도 및 심장 바이오마커 모니터링이 필수적이다."
+      }
+    },
+    {
+      "id": "pmid_43207350",
+      "source": "PubMed",
+      "title": "Effects of dietary nitrate and vitamin C co-supplementation on blood pressure and endothelial function in individuals with overweight and obesity: a randomised crossover double-blind study.",
+      "authors": "Lbban E, Nixon A, Keeton M et al.",
+      "journal": "The British journal of nutrition",
+      "published_date": "2026-Dec-18",
+      "doi": "10.1017/S0007114526109763",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207350/",
+      "abstract": "Elevated blood pressure remains a significant cardiovascular risk factor. Inorganic nitrate (NO₃⁻) and vitamin C supplementation have independently shown promise in improving cardiovascular outcomes. This study aimed to investigate whether co-supplementation of inorganic NO₃⁻ and vitamin C improves blood pressure and endothelial function in individuals with overweight and obesity. Fifteen participants (13 women, 2 men; age 54·6 ± 6·2 years; BMI 33·9 ± 4·9 kg/m2) completed three 3-d interventions in a randomised, double-blind, placebo-controlled crossover design: (1) NO₃⁻-rich beetroot juice (800 mg/d) plus vitamin C (1000 mg/d) (N + VC); (2) NO₃⁻-rich beetroot juice plus placebo (N); and (3) NO₃⁻-depleted beetroot juice plus placebo (CON; control). Resting blood pressure (laboratory- and home-based) showed no significant changes across interventions. Flow-mediated vasodilation improved in N + VC, but not N, when compared with CON (mean difference (95 % CI): 5·01 (1·41-8·61) %, P = 0·001). Heart rate increased in N compared with N + VC (mean difference (95 % CI): 6·3 (1·6-10·9) bpm, P = 0·011), but not in CON. Both N and N + VC significantly increased salivary nitrite (NO₂⁻) and NO₃⁻ and urinary NO₃⁻ compared with CON. Urinary vitamin C increased only in N + VC (P = 0·011). Three-day co-supplementation of dietary NO₃⁻ and vitamin C significantly improved endothelial function but not resting blood pressure in middle-aged and older individuals with overweight and obesity. As this study did not include a vitamin C-only condition, whether this effect is synergistic or driven by vitamin C alone remains unclear. Further studies are needed to confirm the mechanism and therapeutic potential.",
+      "keywords": [
+        "endothelial function",
+        "obesity"
+      ],
+      "ai_summary": {
+        "korean_title": "과체중 및 비만 성인에서 식이 무기질 질산염과 비타민 C 병용 보충이 혈압 및 내피세포 기능에 미치는 영향: 무작위 교차 이중맹검 연구",
+        "one_line_summary": "질산염과 비타민 C의 3일간 병용 보충은 안정시 혈압을 변화시키지 않으나, 내피세포 기능을 유의하게 개선한다.",
+        "objective": "본 연구는 과체중 및 비만 성인을 대상으로 무기질 질산염과 비타민 C의 병용 보충이 안정시 혈압 및 내피세포 기능에 미치는 효과를 규명하고자 하였다.",
+        "methodology": "연구는 무작위, 이중맹검, 위약 대조 교차 설계로 진행되었으며, 과체중 및 비만인 15명(평균 연령 54.6세, BMI 33.9 kg/m2)을 대상으로 3일간 3가지 중재(질산염+비타민 C, 질산염+위약, 대조군)를 수행하고 혈류매개 확장반응(FMD) 및 혈압 등을 측정하였다.",
+        "key_results": "질산염과 비타민 C 병용 보충군(N+VC)은 대조군(CON)에 비해 혈류매개 확장반응(FMD)이 유의하게 향상되었으나(평균 차이 5.01%, P=0.001), 안정시 혈압은 모든 중재 간에 유의한 차이가 없었다. 또한 질산염 단독군(N)과 병용군(N+VC) 모두에서 타액 및 소변의 질산염과 아질산염 수치가 대조군 대비 유의하게 증가하였다.",
+        "conclusion": "중년 및 노인 과체중·비만 환자에서 식이 질산염과 비타민 C의 단기 병용 보충은 혈압 변동 없이 내피세포 기능을 향상시키는 데 기여하며, 향후 정확한 작용 기전 확인을 위한 추가 연구가 필요하다."
+      }
+    },
+    {
+      "id": "pmid_43229870",
+      "source": "PubMed",
+      "title": "Subclinical Hypothyroidism in Heart Failure: Pathophysiological Insights, Therapeutic Controversies, and Future Directions.",
+      "authors": "Sabouri E, Behrouzieh S, Rezaei N et al.",
+      "journal": "Cardiology research and practice",
+      "published_date": "2026-01-01",
+      "doi": "10.1155/crp-26-00447",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229870/",
+      "abstract": "Subclinical hypothyroidism (SCH), characterized by elevated serum TSH levels with normal free thyroxine concentrations, is a prevalent endocrine disorder increasingly recognized for its cardiovascular implications. Among these, heart failure (HF) has emerged as a clinically important yet incompletely understood complication. Thyroid hormones play essential roles in maintaining cardiovascular homeostasis through the regulation of myocardial contractility, calcium handling, vascular resistance, mitochondrial energy metabolism, and cardiac electrophysiology. Accordingly, even mild thyroid dysfunction may adversely affect cardiac structure and function through interconnected vascular, hemodynamic, and neurohormonal mechanisms, potentially contributing to HF development and progression. Epidemiological studies and meta-analyses have consistently associated SCH with an increased risk of HF events, hospitalization, adverse cardiovascular outcomes, and mortality, particularly among individuals with TSH levels of ≥ 10 mIU/L. However, the role of levothyroxine replacement therapy in SCH remains controversial. Experimental studies and small clinical investigations generally suggest improvements in cardiac function, endothelial dysfunction, and ventricular remodeling following thyroid hormone replacement, whereas larger randomized trials, particularly in older adults, have produced conflicting findings. Emerging evidence suggests that therapeutic benefits may vary according to patient-specific factors, including age, baseline TSH level, HF phenotype, and comorbidity burden. This review examines the epidemiological and pathophysiological links between SCH and HF, with particular emphasis on cardiac dysfunction and arrhythmogenesis. It also evaluates the clinical evidence for levothyroxine therapy and its potential role in HF prevention and management. Further adequately powered randomized controlled trials are needed to establish the efficacy and safety of thyroid hormone replacement and identify patient subgroups most likely to benefit.",
+      "keywords": [
+        "cardiac function",
+        "older adults"
+      ],
+      "ai_summary": {
+        "korean_title": "심부전 환자における 무증상 갑상선기능저하증의 병태생리학적 기전과 레보티록신 치료의 임상적 쟁점",
+        "one_line_summary": "무증상 갑상선기능저하증은 심부전 위험을 증가시키나, 레보티록신 치료의 효능에 대해서는 여전히 논란이 존재한다.",
+        "objective": "본 연구는 무증상 갑상선기능저하증(SCH)과 심부전(HF) 간의 역학적 및 병태생리학적 연관성을 규명하고, 심장 기능 부전과 부정맥 발생에 미치는 영향을 검토하고자 하였다.",
+        "methodology": "갑상선 호르몬이 심근 수축력, 칼슘 조절, 혈관 저항에 미치는 영향에 관한 기존 역학 연구, 메타분석 및 임상 시험 문헌들을 종합적으로 고찰하여 SCH와 심부전의 연관성과 레보티록신 대체 요법의 임상적 근거를 평가하였다.",
+        "key_results": "역학 연구에 따르면 SCH는 특히 TSH 수치가 10 mIU/L 이상인 환자에서 심부전 사건, 입원율, 그리고 심혈관 사망 위험 증가와 유의하게 연관되는 것으로 나타났다. 반면, 레보티록신 대체 요법은 소규모 임상에서 심장 기능과 내피세포 기능을 개선했으나 대규모 무작위 시험에서는 상반된 결과를 보였다.",
+        "conclusion": "무증상 갑상선기능저하증은 심부전의 발병과 진행에 악영향을 미칠 수 있으나, 레보티록신 치료의 효과는 환자의 연령, 기저 TSH 수치, 심부전 표현형 등에 따라 달라지므로 향후 대규모 무작위 대조군 연구가 필요하다."
+      }
+    },
+    {
+      "id": "pmid_43210744",
+      "source": "PubMed",
+      "title": "High pulse pressure is associated with increased long-term cardiovascular and stroke mortality in individuals with metabolic syndrome.",
+      "authors": "Wang CY, Tsai KH, Liang HW et al.",
+      "journal": "PloS one",
+      "published_date": "2026-01-01",
+      "doi": "10.1371/journal.pone.0364268",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210744/",
+      "abstract": "Elevated pulse pressure (PP), an easily obtained hemodynamic measure that may indirectly reflect arterial stiffness, has been associated with adverse cardiovascular outcomes. Individuals with metabolic syndrome (MetS) are also at increased risk of cardiovascular events and mortality. This study investigated the association between PP and long-term all-cause, cardiovascular disease (CVD), and stroke mortality according to MetS status. A total of 377,729 adults aged ≥20 years who underwent health examinations between 1997 and 2016 were included in this population-based cohort study. Participants were classified into four age- and sex-specific PP categories based on previously defined reference distributions: low (<-1 SD), standard (±1 SD), high (+1 to +2 SD), and very high (>+2 SD). Mortality outcomes were ascertained through linkage to the national death registry. Multivariable Cox proportional hazards models were fitted separately within each MetS stratum, with standard PP as the within-stratum reference category. The mean follow-up duration was 13.5 ± 4.5 years. Among individuals with MetS, higher PP was associated with older age, female sex, elevated blood pressure, and reduced eGFR. In fully adjusted models, very high PP was associated with higher all-cause (HR 1.24 and 1.28), CVD (HR 2.05 and 1.36), and stroke mortality (HR 2.21 and 1.82) in MetS-free and MetS participants, respectively, whereas associations for high PP were weaker and largely nonsignificant. Formal PP × MetS interaction tests were not statistically significant (all-cause mortality, p = 0.56; CVD mortality, p = 0.15; stroke mortality, p = 0.28), providing no evidence that MetS significantly modified the PP-mortality associations. In conclusion, elevated PP was associated with increased risks of all-cause, CVD, and stroke mortality in both individuals with and without MetS. PP may therefore serve as a simple, widely available associated risk marker for long-term mortality, irrespective of MetS status.",
+      "keywords": [
+        "arterial stiffness",
+        "metabolic syndrome"
+      ],
+      "ai_summary": {
+        "korean_title": "대사증후군 동반 여부에 따른 고맥압과 장기 심혈관 및 뇌졸중 사망률의 연관성",
+        "one_line_summary": "매우 높은 맥압은 대사증후군 유무와 관계없이 심혈관 및 뇌졸중 사망 위험을 유의하게 증가시킨다.",
+        "objective": "본 연구는 대사증후군(MetS) 상태에 따라 맥압(PP)이 장기적인 총 사망률, 심혈관질환(CVD) 사망률, 뇌졸중 사망률에 미치는 영향을 규명하고자 하였다.",
+        "methodology": "1997년부터 2016년까지 건강검진을 받은 20세 이상 성인 377,729명을 대상으로 한 대규모 코호트 연구로 수행되었다. 맥압은 연령 및 성별 기준에 따라 4개 범주로 분류하였고, 다변수 콕스 비례 위험 모델을 사용하여 사망 위험을 분석하였다.",
+        "key_results": "다변수 보정 모델에서 매우 높은 맥압(>+2 SD)은 대사증후군 환자군의 심혈관 사망률(HR 1.36)과 뇌졸중 사망률(HR 1.82)을 유의하게 증가시켰으며, 대사증후군이 없는 군에서도 유사한 위험 증가가 관찰되었다.",
+        "conclusion": "상승된 맥압은 대사증후군 동반 여부와 관계없이 장기적인 심혈관 및 뇌졸중 사망 위험을 예측하는 단순하고 유용한 임상적 위험 표지자로 활용될 수 있다."
       }
     }
   ]
